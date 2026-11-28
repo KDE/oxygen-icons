@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg6">
-  <defs>
+  <defs id="defs1">
     <style id="current-color-scheme" type="text/css">
      .ColorScheme-Text { color:#232629; }
      .ColorScheme-Highlight { color:#3daee9; }
@@ -16,5 +16,5 @@
   <path d="m4.5 7v2" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" id="path3" class="ColorScheme-Text" stroke="currentColor"/>
   <path d="m4.5 14v2" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" id="path4" class="ColorScheme-Text" stroke="currentColor"/>
   <path d="m4.5 21v2" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" id="path5" class="ColorScheme-Text" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m14.1 25.137.33473.04783c.14144.02021.28309.03244.42418.03593.98761.02442 1.95-.35673 2.6573-1.0642l8.2052-8.2079c2.3024-2.3032 2.3728-5.9929.21096-8.3808-2.369-2.6167-6.3764-2.5199-8.717-.12574l-8.2052 8.2079c-.80825.80849-1.1874 1.9505-1.0257 3.0824l.6733 4.7147c.078896.55242.51156.98524 1.0638 1.0642l1.0788.15416m-3.8858 1.4675c1.1491-.4832.38563-2.0756-.68946-2.0812-2.2982-.01196-2.2982 3.4484-.056075 3.4484h4.3083c1.8891 0 2.0678-.8215 2.0678-3.44 0-1.1833-.26752-1.4569-1.1314-2.321-.58843-.5891-.58843-1.5437 0-2.1328.58919-.59006 1.5452-.59006 2.1343 0 .58843.5891.58843 1.5437 0 2.1328" stroke="currentColor" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" transform="translate(15.25 14) scale(.52)" stroke-width="1.923077"/>
+  <path class="ColorScheme-Text" d="m 22.582,27.27124 0.17406,0.02487 c 0.07355,0.01051 0.147206,0.01687 0.220573,0.01868 0.513557,0.0127 1.014,-0.185499 1.381796,-0.553384 l 4.266704,-4.268108 c 1.197248,-1.197664 1.233856,-3.116308 0.109699,-4.358016 -1.23188,-1.360684 -3.315728,-1.310348 -4.53284,-0.06538 l -4.266704,4.268108 c -0.42029,0.420415 -0.617448,1.01426 -0.533364,1.602848 l 0.350116,2.451644 c 0.04103,0.287259 0.266012,0.512325 0.553176,0.553384 l 0.560976,0.08016 m -2.020616,0.7631 c 0.597532,-0.251264 0.200528,-1.079312 -0.358519,-1.082224 -1.195064,-0.0062 -1.195064,1.793168 -0.02916,1.793168 h 2.240316 c 0.982332,0 1.075256,-0.42718 1.075256,-1.7888 0,-0.615316 -0.13911,-0.757588 -0.588328,-1.20692 -0.305983,-0.306332 -0.305983,-0.802724 0,-1.109056 0.306379,-0.306832 0.803504,-0.306832 1.109836,0 0.305984,0.306332 0.305984,0.802724 0,1.109056" stroke="currentColor" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5;paint-order:markers fill stroke" stroke-width="1" id="path2"/>
 </svg>
