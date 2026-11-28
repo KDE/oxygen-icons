@@ -2,6 +2,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
   <defs><style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style></defs>
   <g transform="translate(1,1)"><path class="ColorScheme-Text" d="M3.5 3.5h15v5h-10v10h-5z" fill="currentColor" fill-opacity=".1"/>
-  <path class="ColorScheme-Text" d="M8.5 3.5h10v5h-10v10h-5v-10" fill="none" stroke="currentColor" stroke-linejoin="miter"/>
+  <path class="ColorScheme-Text" d="M8.5 3.5H18.5M18.5 8.5H8.5V18.5M3.5 18.5V8.5" fill="none" stroke="currentColor" stroke-linejoin="miter"/>
   <path class="ColorScheme-Highlight" d="M3.5 8.5v-5h5" fill="none" stroke="currentColor" stroke-linejoin="miter"/>
 </g></svg>
