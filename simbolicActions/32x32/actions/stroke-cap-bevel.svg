@@ -4,6 +4,6 @@
     <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
   </defs>
   <path class="ColorScheme-Text" d="M12.5 5.5h14v7h-14v14h-7v-14z" fill="currentColor" fill-opacity=".1"/>
-  <path class="ColorScheme-Text" d="M12.5 5.5h14v7h-14v14h-7v-14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="ColorScheme-Text" d="M12.5 5.5H26.5M26.5 12.5H12.5V26.5M5.5 26.5V12.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
   <path class="ColorScheme-Highlight" d="M5.5 12.5l7-7" fill="none" stroke="currentColor" stroke-linecap="round"/>
 </svg>
