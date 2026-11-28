@@ -1,11 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
-  <defs><style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style></defs>
-  <path class="ColorScheme-Text" d="M5.5 14.5h2v-4l3-3h4v-2h12v7h-14v14h-7z" fill="currentColor" fill-opacity=".1"/>
-  <path class="ColorScheme-Text" d="M14.5 5.5h12v7h-14v14h-7v-12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="ColorScheme-Highlight" d="m7.3 10.7 3.4-3.4" fill="none" stroke="currentColor" stroke-linecap="round"/>
-  <g fill="none">
-    <rect class="ColorScheme-Highlight" x="3.5" y="10.5" width="4" height="4" rx=".75" stroke="currentColor"/>
-    <rect class="ColorScheme-Highlight" x="10.5" y="3.5" width="4" height="4" rx=".75" stroke="currentColor"/>
-  </g>
+  <defs>
+    <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
+  </defs>
+  <path class="ColorScheme-Text" d="M12.5 5.5h14v7h-14v14h-7v-14z" fill="currentColor" fill-opacity=".1"/>
+  <path class="ColorScheme-Text" d="M12.5 5.5h14v7h-14v14h-7v-14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="ColorScheme-Highlight" d="M5.5 12.5l7-7" fill="none" stroke="currentColor" stroke-linecap="round"/>
 </svg>
