@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg6">
+  <defs id="defs3">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+    <radialGradient id="face-background" cx="15.888889" cy="9.6296301" r="19" gradientUnits="userSpaceOnUse" fx="15.888889" fy="9.6296301">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity=".02" id="stop1"/>
+      <stop class="ColorScheme-Text" offset=".45" stop-color="currentColor" stop-opacity=".06" id="stop2"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".18" id="stop3"/>
+    </radialGradient>
+  </defs>
+  <path class="ColorScheme-Text" d="m 7.5,4.5 h 17 c 1.656854,0 3,1.3431458 3,3 v 7.325444 A 12.674556,12.674556 135 0 1 14.825444,27.5 H 7.5 c -1.6568542,0 -3,-1.343146 -3,-3 v -17 c 0,-1.6568542 1.3431458,-3 3,-3 z" fill="url(#face-background)" stroke="currentColor" stroke-linejoin="round" id="path3"/>
+  <circle class="ColorScheme-Text" cx="20.5" cy="12" r="0.94486338" fill="none" fill-opacity="0.7" stroke="currentColor" stroke-width="0.999998" stroke-opacity="1" transform="translate(-1 -1)" id="circle4"/>
+  <path class="ColorScheme-Text" fill="none" fill-opacity="0.7" d="m 12.397867,12.253686 a 0.94486338,0.94486338 0 0 1 -0.880815,0.690721 0.94486338,0.94486338 0 0 1 -0.922013,-0.634682" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" stroke-opacity="1" transform="translate(-1 -1)" id="path5"/>
+  <path d="M 21.630755,19.250918 A 6.5018353,6.5018353 0 0 1 16,22.501835 6.5018353,6.5018353 0 0 1 10.369245,19.250918" fill="none" fill-opacity="0" fill-rule="evenodd" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" stroke-dashoffset="0.5" stroke-opacity="1" paint-order="markers fill stroke" class="ColorScheme-Text" transform="translate(-1 -1)" id="path6"/>
+</svg>
