@@ -6,11 +6,11 @@
       <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:1" offset="0" id="stop2"/>
       <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:0" offset="1" id="stop3"/>
     </linearGradient>
-    <linearGradient xlink:href="#linearGradient2" id="linearGradient4" gradientUnits="userSpaceOnUse" x1="6" y1="8" x2="11" y2="8"/>
+    <linearGradient xlink:href="#linearGradient2" id="linearGradient4" gradientUnits="userSpaceOnUse" x1="6.5" y1="8" x2="11.5" y2="8"/>
   </defs>
-  <path class="ColorScheme-Text" d="M7 14.5H3.5a2 2 0 0 1-2-2V3.5a2 2 0 0 1 2-2H12.5a2 2 0 0 1 2 2V6.0" fill="none" stroke="currentColor" stroke-linecap="round"/>
+  <path class="ColorScheme-Text" d="M7 14.5H3.5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v3" fill="none" stroke="currentColor" stroke-linecap="round"/>
   <g>
-    <path class="ColorScheme-Highlight" d="M10.5 8a3.5 3.5 0 1 1-5.4-3H4.5a.75.75 0 0 1 0-1.5H8v3.25a.75.75 0 0 1-1.5 0v-.6A2 2 0 1 0 9 8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="path3" style="stroke:url(#linearGradient4)" stroke-width="1"/>
+    <path class="ColorScheme-Highlight" d="M9 8.3a2.9 2.9 0 1 1-1.5-3.8M4.5 4.5h3v3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="path3" style="stroke:url(#linearGradient4)" stroke-width="1"/>
     </g>
-  <path class="ColorScheme-Highlight" d="M 10.5 10.05 V 8.2 Q 10.5 7.5 11.2 7.5 H 12.8 Q 13.5 7.5 13.5 8.2 V 10.05 Q 13.5 10.5 13.95 10.5 H 14.7 Q 15.5 10.5 15.08 11.15 L 12.36 14.91 Q 12.0 15.370000000000001 11.64 14.91 L 8.1 11.15 Q 7.64 10.5 8.5 10.5 H 10.05 Q 10.5 10.5 10.5 10.05 Z" fill="currentColor" fill-opacity=".4" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="ColorScheme-Highlight" d="M11.5 8.5h2v3h2l-3 3-3-3h2z" fill="currentColor" fill-opacity=".4" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
