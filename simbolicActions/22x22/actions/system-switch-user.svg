@@ -4,6 +4,6 @@
     <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
   </defs>
   <rect class="ColorScheme-Text" x="1.5" y="1.5" width="19" height="19" rx="2" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M4.1 7.1 7.65 3.8a.5.5 0 0 1 .85.36V6.5h5a1 1 0 0 1 0 2h-5v2.34a.5.5 0 0 1-.85.36L4.1 7.9a.55.55 0 0 1 0-.8Z" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="ColorScheme-Highlight" d="M4.1 7.1 7.65 3.8a.5.5 0 0 1 .85.36V6.5h5a1 1 0 0 1 0 2h-5v2.34a.5.5 0 0 1-.85.36L4.1 7.9a.55.55 0 0 1 0-.8Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180 11 11)"/>
+  <path class="ColorScheme-Text" d="M9 12.5h3a1.5 1.5 0 0 0 1.5-1.5q0-.7.5-.2l3.25 3.2-3.25 3.2q-.5.5-.5-.2v-1.5h-3a3 3 0 0 1-2.12-.88L6.25 12.5" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="ColorScheme-Text" d="M9 12.5h2.7q1.65 0 1.8-1.5.05-.7.5-.2l3.25 3.2-3.25 3.2q-.5.5-.5-.2v-1.5h-3a3 3 0 0 1-2.12-.88L6.25 12.5" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180 11 11)"/>
 </svg>
