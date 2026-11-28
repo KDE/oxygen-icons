@@ -1,1 +1,12 @@
-document-open-folder.svg
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" version="1.1" viewBox="0 0 24 24">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }
+     .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g transform="translate(1,1)"><g transform="translate(-1.16 -1.16) scale(0.76)" stroke-width="1.315789"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" stroke="none" fill="currentColor" opacity=".10" d="M5 5h10.2q.9 0 1.2 1.1.4 1.9 2.8 1.9h7q1.8 0 1.8 1.9V11q-.8-1-2-1H5.8q-1.1 0-1.8.7V6q0-1 1-1Z"/><path class="ColorScheme-Text" d="M14.5 27.5H6.7a3.2 3.2 0 0 1-3.2-3.2V12.8a2.3 2.3 0 0 1 2.3-2.3h20.4a2.3 2.3 0 0 1 2.3 2.3v1.7" style="paint-order:fill markers stroke" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="m3.5 9.5V5.977c0-.81557.66114-1.4768 1.4768-1.4768h10.282c.81557 0 1.4768.71993 1.4768 1.5355.20473 1.0135 1.0736 1.4645 2.2059 1.4645h7.3529c1.2183 0 2.2059.9876 2.2059 2.2059" style="paint-order:fill markers stroke" stroke="currentColor"/>
+ </g>
+<path class="ColorScheme-Text" d="m 22.582,27.27124 0.17406,0.02487 c 0.07355,0.01051 0.147206,0.01687 0.220573,0.01868 0.513557,0.0127 1.014,-0.185499 1.381796,-0.553384 l 4.266704,-4.268108 c 1.197248,-1.197664 1.233856,-3.116308 0.109699,-4.358016 -1.23188,-1.360684 -3.315728,-1.310348 -4.53284,-0.06538 l -4.266704,4.268108 c -0.42029,0.420415 -0.617448,1.01426 -0.533364,1.602848 l 0.350116,2.451644 c 0.04103,0.287259 0.266012,0.512325 0.553176,0.553384 l 0.560976,0.08016 m -2.020616,0.7631 c 0.597532,-0.251264 0.200528,-1.079312 -0.358519,-1.082224 -1.195064,-0.0062 -1.195064,1.793168 -0.02916,1.793168 h 2.240316 c 0.982332,0 1.075256,-0.42718 1.075256,-1.7888 0,-0.615316 -0.13911,-0.757588 -0.588328,-1.20692 -0.305983,-0.306332 -0.305983,-0.802724 0,-1.109056 0.306379,-0.306832 0.803504,-0.306832 1.109836,0 0.305984,0.306332 0.305984,0.802724 0,1.109056" stroke="currentColor" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5;paint-order:markers fill stroke" stroke-width="1.315789" id="path2"/>
+</g></g></svg>
