@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+    <radialGradient id="face-background" cx="15.888889" cy="9.6296301" r="19" gradientUnits="userSpaceOnUse" fx="15.888889" fy="9.6296301" gradientTransform="scale(0.5)">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity=".02" id="stop1"/>
+      <stop class="ColorScheme-Text" offset=".45" stop-color="currentColor" stop-opacity=".06" id="stop2"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".18" id="stop3"/>
+    </radialGradient>
+  </defs><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 1.5h9a2 2 0 0 1 2 2v4a7 7 0 0 1-7 7h-4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z" fill="url(#face-background)" stroke="currentColor" class="ColorScheme-Text"/><circle cx="10" cy="5.5" r="0.75" stroke="currentColor" class="ColorScheme-Text"/><path d="M4.5 5.5q1 1.5 2 0" stroke="currentColor" class="ColorScheme-Text"/><path d="M4.5 9q2.5 3.5 6 0" stroke="currentColor" class="ColorScheme-Text"/></g></svg>
