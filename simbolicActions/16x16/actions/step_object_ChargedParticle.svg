@@ -3,6 +3,6 @@
   <defs id="defs1">
     <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
   </defs>
-  <circle class="ColorScheme-Text" cx="7.5" cy="7.5" r="5.5" fill="currentColor" fill-opacity="0.1" stroke="currentColor" id="circle1"/>
-  <path class="ColorScheme-Highlight" d="M5.5 6.5h4m-2-2v4m-2 2h4" fill="none" stroke="currentColor" stroke-linecap="round" id="path1"/>
+  <circle class="ColorScheme-Text" cx="7.5000005" cy="8.5" r="7" fill="currentColor" fill-opacity="0.1" stroke="currentColor" id="circle1" style="stroke-width:1"/>
+  <path class="ColorScheme-Highlight" d="M 4.7857143,6.5 H 10.214286 M 7.5000001,3.8333334 V 9.1666665 M 4.7857143,12.5 h 5.4285717" fill="none" stroke="currentColor" stroke-linecap="round" id="path1" style="stroke-width:1"/>
 </svg>
