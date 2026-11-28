@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg2">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
+    <linearGradient id="linearGradient4">
+      <stop class="ColorScheme-Text" stop-color="currentColor" style="stop-opacity:0.14901961" offset="0.6104179" id="stop1"/>
+      <stop class="ColorScheme-Text" stop-color="currentColor" style="stop-opacity:0" offset="1" id="stop5"/>
+    </linearGradient>
+    <linearGradient xlink:href="#linearGradient4" id="linearGradient5" x1="16.602724" y1="62" x2="16.602724" y2="10.229925" gradientUnits="userSpaceOnUse"/>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="g2">
+    <path stroke="currentColor" class="ColorScheme-Text" d="m 10.5,28.5 h -4 c -1.6568542,0 -3,-1.343146 -3,-3 v -19 c 0,-1.6568542 1.3431458,-3 3,-3 h 19 c 1.656854,0 3,1.3431458 3,3 v 19 c 0,1.656854 -1.343146,3 -3,3 h -4" id="path1"/>
+    <path stroke="currentColor" class="ColorScheme-Highlight" d="M 7.5,8.5 H 9 a 4.5,4.5 45 0 1 4.5,4.5 v 9 L 10,18.5 C 9.611156,18.118857 8.988844,18.118857 8.6,18.5 L 7,20.1 c -0.381143,0.388844 -0.381143,1.011156 0,1.4 l 8.299024,8.306898 c 0.388844,0.381143 1.011156,0.381143 1.4,0 L 25,21.5 c 0.381143,-0.388844 0.381143,-1.011156 0,-1.4 l -1.6,-1.6 c -0.388844,-0.381143 -1.011156,-0.381143 -1.4,0 L 18.5,22 V 13 A 4.5,4.5 135 0 1 23,8.5 h 1.5" id="path2" style="fill:url(#linearGradient5);fill-opacity:1"/>
+  </g>
+</svg>
