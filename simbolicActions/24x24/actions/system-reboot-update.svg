@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
+    <linearGradient id="linearGradient2">
+      <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:1" offset="0" id="stop2"/>
+      <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:0" offset="1" id="stop3"/>
+    </linearGradient>
+    <linearGradient xlink:href="#linearGradient2" id="linearGradient3" x1="25.015226" y1="7.9549417" x2="25.015226" y2="23.646446" gradientUnits="userSpaceOnUse"/>
+    <linearGradient xlink:href="#linearGradient2" id="linearGradient4" gradientUnits="userSpaceOnUse" x1="-1.7537018" y1="16.025948" x2="25.015226" y2="16.025947"/>
+  </defs>
+  <g transform="translate(1,1)"><path class="ColorScheme-Text" d="M10 20.5H3.5a2 2 0 0 1-2-2V3.5a2 2 0 0 1 2-2H18.5a2 2 0 0 1 2 2V9.0" fill="none" stroke="currentColor" stroke-linecap="round"/>
+  <g transform="translate(-.5 -.5) scale(0.666666667)">
+    <path class="ColorScheme-Highlight" d="M 24.5,16.5 A 8.5,8.5 0 1 1 12.1,9.45 H 10 a 1,1 0 0 1 -1,-1 v -0.9 a 1,1 0 0 1 1,-1 h 6.5 a 1,1 0 0 1 1,1 v 6 a 1,1 0 0 1 -1,1 h -1 a 1,1 0 0 1 -1,-1 v -1.7 a 5.5,5.5 0 1 0 7,4.65" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="path3" style="stroke:url(#linearGradient4)" stroke-width="1.49999999925"/>
+    <path class="ColorScheme-Highlight" d="M 11.813371,24.384107 C 5.9543387,21.052963 6.1172227,12.553922 12.1,9.45 H 10 c -0.5522847,0 -1,-0.4477153 -1,-1 v -0.9 c 0,-0.5522847 0.4477153,-1 1,-1 h 6.5 c 0.552285,0 1,0.4477153 1,1 v 6 c 0,0.552285 -0.447715,1 -1,1 h -1 c -0.552285,0 -1,-0.447715 -1,-1 v -1.7 c -4.494041,1.307368 -5.40514,7.272658 -1.50687,9.862223" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="path1" style="stroke:url(#linearGradient3)" stroke-width="1.49999999925"/>
+  </g>
+  <path class="ColorScheme-Highlight" d="M 14.5 14.05 V 11.2 Q 14.5 10.5 15.2 10.5 H 17.8 Q 18.5 10.5 18.5 11.2 V 14.05 Q 18.5 14.5 18.95 14.5 H 20.8 Q 21.6 14.5 21.18 15.15 L 16.86 20.610000000000003 Q 16.5 21.07 16.14 20.610000000000003 L 11.7 15.15 Q 11.24 14.5 12.1 14.5 H 14.05 Q 14.5 14.5 14.5 14.05 Z" fill="currentColor" fill-opacity=".4" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
