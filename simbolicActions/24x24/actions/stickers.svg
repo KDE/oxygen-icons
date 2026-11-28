@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+    <radialGradient id="face-background" cx="15.888889" cy="9.6296301" r="19" gradientUnits="userSpaceOnUse" fx="15.888889" fy="9.6296301" gradientTransform="scale(0.6875)">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity=".02" id="stop1"/>
+      <stop class="ColorScheme-Text" offset=".45" stop-color="currentColor" stop-opacity=".06" id="stop2"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".18" id="stop3"/>
+    </radialGradient>
+  </defs><g transform="translate(1,1)"><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 2.5h13a2 2 0 0 1 2 2v6a9 9 0 0 1-9 9h-6a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z" fill="url(#face-background)" stroke="currentColor" class="ColorScheme-Text"/><circle cx="13.5" cy="7.5" r="1" stroke="currentColor" class="ColorScheme-Text"/><path d="M6.5 7.5q1 2 2.5 0" stroke="currentColor" class="ColorScheme-Text"/><path d="M6.5 12.5q4 5 8 0" stroke="currentColor" class="ColorScheme-Text"/></g></g></svg>
