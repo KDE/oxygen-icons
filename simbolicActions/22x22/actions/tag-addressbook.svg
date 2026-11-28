@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" version="1.1" id="svg6">
+  <defs>
+    <style id="current-color-scheme" type="text/css">
+     .ColorScheme-Text { color:#232629; }
+     .ColorScheme-Highlight { color:#3daee9; }
+   </style>
+  </defs>
+  <g transform="matrix(.99985 0 0 .99731 .67905 2.2098)" style="stroke-width:1.0014" id="g3">
+    <g class="ColorScheme-Text" transform="matrix(1.3529,0,0,1.3529,-1.8824,-1.8824)" style="stroke-width:.74016" id="g2">
+      <g style="stroke-width:.74016" id="g1">
+        <path class="ColorScheme-Text" d="m4.9553 10.5v1.601a.62241.62241 135 01-.62241.62241h-.23371a.62243.62243 135 00-.62243.62241l-4.1e-6.15223v.36222c0 1.0097 1.055 1.8282 2.0647 1.8282H7.6M16.0444 6.4418l-.0022-4.5124c-.000588-.99782-.80965-1.8064-1.8075-1.8064h-10.003c-.41725 0-.7556.33825-.75549.75549l.000292.74211h.85612a.62241.62241 45 01.62241.62241v.96379a.62241.62241 135 01-.62241.62241h-.23369a.62241.62241 135 00-.62241.62241v.97861a.62241.62241 45 00.62241.62241h.23371a.62241.62241 45 01.62241.62241v.97861a.62241.62241 135 01-.62241.62241h-.23371a.62241.62241 135 00-.62241.62241v1.601" style="fill:none;paint-order:fill markers stroke;stroke-linecap:round;stroke-linejoin:round;stroke-width:.74016" id="path1" stroke="currentColor"/>
+      </g>
+    </g>
+  </g>
+  <path d="m1.5 3.24v1.6801" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" id="path3" class="ColorScheme-Text" stroke="currentColor"/>
+  <path d="m1.5 9.3204v1.6801" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" id="path4" class="ColorScheme-Text" stroke="currentColor"/>
+  <path d="m1.5 15.401v1.4801" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" id="path5" class="ColorScheme-Text" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="m8.8531 18.444.2913.04161c.12309.01758.24636.02822.36914.03125.85947.02124 1.697-.31034 2.3125-.92578l7.1406-7.1406c2.0037-2.0037 2.0649-5.2136.18359-7.291-2.0616-2.2764-5.5491-2.1922-7.586-.10939l-7.1406 7.1406c-.70338.70336-1.0333 1.6969-.89258 2.6816l.58594 4.1016c.068659.48059.44518.85713.92578.92578l.9388.13412m-3.3816 1.2766c1-.42036.3356-1.8057-.6-1.8106-2-.0104-2 3-.048799 3h3.7493c1.644 0 1.7995-.71468 1.7995-2.9927 0-1.0294-.23281-1.2674-.9846-2.0192-.51208-.5125-.51208-1.343 0-1.8555.51274-.51333 1.3447-.51333 1.8574 0 .51208.5125.51208 1.343 0 1.8555" stroke="currentColor" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" transform="translate(10.2 10.5) scale(.51)" stroke-width="1.9607843137254901"/>
+</svg>
