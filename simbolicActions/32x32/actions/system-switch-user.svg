@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg2">
+  <defs id="defs1">
     <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
   </defs>
-  <rect class="ColorScheme-Text" x="3.5" y="3.5" width="25" height="25" rx="3" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M6.8 11.35l4.8-4.25q.9-.8.9.4v2h4c4.2 0 7.1 2.2 8 5.9q.2.9-.55.38c-2.3-1.85-4.65-2.28-7.45-2.28h-4v2q0 1.2-.9.4l-4.8-4.25q-.18-.15 0-.3Z" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"/>
-  <path class="ColorScheme-Highlight" d="M6.8 11.35l4.8-4.25q.9-.8.9.4v2h4c4.2 0 7.1 2.2 8 5.9q.2.9-.55.38c-2.3-1.85-4.65-2.28-7.45-2.28h-4v2q0 1.2-.9.4l-4.8-4.25q-.18-.15 0-.3Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" transform="rotate(180 16 16)"/>
+  <rect class="ColorScheme-Text" x="3.5" y="3.5" width="25" height="25" rx="3" fill="none" stroke="currentColor" id="rect1"/>
+  <path class="ColorScheme-Text" d="m 12.522278,18.5 h 4.487652 a 2,2 135 0 0 2,-2 c 0,-0.8 0.3,-0.933333 0.9,-0.4 l 4.299999,4.25 c 0.12,0.1 0.12,0.2 0,0.3 L 19.90993,24.9 c -0.6,0.533333 -0.9,0.4 -0.9,-0.4 v -2 H 14.268235 A 3.7620813,3.7620813 22.5 0 1 11.608042,21.398112 L 8.70993,18.5" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" id="path2" transform="translate(0.5)"/>
+  <path class="ColorScheme-Text" d="m 12.522278,18.5 h 3.98758 a 2.263886,2.263886 141.341 0 0 2.500072,-2 c 0,-0.8 0.3,-0.933333 0.9,-0.4 l 4.299999,4.25 c 0.12,0.1 0.12,0.2 0,0.3 L 19.90993,24.9 c -0.6,0.533333 -0.9,0.4 -0.9,-0.4 v -2 H 14.268235 A 3.7620813,3.7620813 22.5 0 1 11.608042,21.398112 L 8.70993,18.5" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" id="path3" transform="rotate(180,16.254929,16)"/>
 </svg>
