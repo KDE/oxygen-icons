@@ -2,8 +2,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
   <defs><style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style></defs>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path class="ColorScheme-Text" stroke="currentColor" opacity=".65" d="M2.6 10.5h-.1a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v.5q0 .5.5.5h1a1 1 0 0 1 1 1v.5"/>
-    <path class="ColorScheme-Text" stroke="currentColor" d="M5.5 14.5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1H7q.5 0 .5-.5v-.5a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v.25M9 8.5h4.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-8"/>
-    <path class="ColorScheme-Highlight" stroke="currentColor" d="M9.5 1.5h1a2 2 0 0 1 2 2m-1.5-.25 1.5 1.5 1.5-1.5"/>
+    <path class="ColorScheme-Text" stroke="currentColor" opacity=".65" d="M2.5 10.5a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1q0 1 1 1h1a1 1 0 0 1 1 1v.5"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M5.5 14.5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1H7q.5 0 .5-.5v-.5a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1M9.5 8.5h4.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-8"/>
+    <path class="ColorScheme-Highlight" stroke="currentColor" d="M9.5 1.5h1a2 2 0 0 1 2 2v1m-1.5-1.5 1.5 1.5 1.5-1.5"/>
   </g>
 </svg>
