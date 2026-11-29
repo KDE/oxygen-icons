@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg6">
+  <defs id="defs1">
+    <style id="current-color-scheme" type="text/css">
+     .ColorScheme-Text { color:#232629; }
+     .ColorScheme-Highlight { color:#3daee9; }
+   </style>
+  </defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g2">
+    <path class="ColorScheme-Text" fill="currentColor" stroke="none" fill-opacity=".10" fill-rule="evenodd" d="M5.5 4.5h21a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3h-21a3 3 0 0 1-3-3v-17a3 3 0 0 1 3-3Z M6.5 6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h19a2 2 0 0 0 2-2v-15a2 2 0 0 0-2-2Z"/><path d="M5.5 4.5h21a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3h-21a3 3 0 0 1-3-3v-17a3 3 0 0 1 3-3Z" id="path1" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M16.5 9.5h8m-8 4h8m-17 6h17m-17 3h12" opacity=".55" id="path2" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+  <g transform="matrix(0.46384485,0,0,0.46384485,2.3828778,4.5406789)" id="g6" style="stroke-width:1.29354">
+    <g transform="matrix(1.4193,0,0,1.4193,-0.060711,-4.8017)" style="stroke-width:0.9114" id="g5">
+      <g transform="translate(-21.5,-12.499)" style="stroke-width:0.9114" id="g4">
+        <path class="ColorScheme-Text" d="m 31.779,34.048158 0.92745,-0.01434 c 1.059,0 1.1661,-0.76164 1.1661,-1.0644 V 23.77266 c 0,-1.0503 -0.85142,-1.9017 -1.9017,-1.9017 h -2.0983 c -0.32014,-1e-6 -0.62717,0.12718 -0.85355,0.35355 l -0.14645,0.14645 m 5.6,-0.5 3.317,0.02533 c 0.32374,0.0025 0.6371,0.11455 0.88898,0.31795 l 0.19406,0.15671" style="fill:none;stroke-width:1.519;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke" stroke="currentColor" id="path3"/>
+        <path class="ColorScheme-Text" d="m 35.967,34.048158 -0.92745,-0.01434 c -0.21128,0 -0.38468,-0.03032 -0.52689,-0.08126" style="fill:none;stroke-width:1.519;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke" stroke="currentColor" id="path4"/>
+      </g>
+    </g>
+  </g>
+</svg>
