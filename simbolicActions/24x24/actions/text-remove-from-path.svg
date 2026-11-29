@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <style id="current-color-scheme">
+      .ColorScheme-Text { color:#232629; }
+      .ColorScheme-Highlight { color:#3daee9; }
+    </style>
+  </defs>
+  <g transform="translate(1,1)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(3.5 11.5) scale(.78) translate(-8 -18.5)">
+      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.282051282051282" d="M 8.8996,14.5 H 7.5033 c -1.1066,0 -2.0036,0.89707 -2.0036,2.0036 0.002,1.1046 0.89908,1.9984 2.0036,1.9963 h 0.01253 c 1.648,0 2.9838,-1.3359 2.9838,-2.9838 v -2.5163 c 0,-0.82841 -0.67155,-1.5 -1.5,-1.5 0,0 -1.2066,10e-7 -1.8625,10e-7 -0.5757,0 -0.93063,0.30138 -1.1374,0.6"/>
+      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.282051282051282" d="m 10.5,18.5 v -3"/>
+    </g>
+    <g transform="translate(8.5 11.5) scale(.75) translate(-13.5 -19.5)">
+      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.3333333333333333" d="m 15.1,14.5 h 1.3963 c 1.1066,0 2.0036,0.99719 2.0036,2.5036 -0.0023,1.294 -0.89908,2.4984 -2.0036,2.4963 h -0.01253 c -1.648,0 -2.9838,-1.3359 -2.9838,-2.9838 V 9.9998"/>
+      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.3333333333333333" d="m 13.5,19.5 v -3"/>
+    </g>
+    <g transform="translate(16.5 11.5) scale(.9) translate(-21.5 -26.5)">
+      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.1111111111111112" d="m 23.5,25.25 v 0.3125 c 0,0.517767 -0.419733,0.9375 -0.9375,0.9375 h -1.5 C 20.199555,26.5 19.5,25.800445 19.5,24.9375 v -1.875 C 19.5,22.199555 20.199555,21.5 21.0625,21.5 h 1.5 c 0.517767,0 0.9375,0.419733 0.9375,0.9375 V 22.75"/>
+    </g>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M1.5 18.5q9.5-7 19 0" opacity=".35"/>
+  <path class="ColorScheme-Highlight" stroke="currentColor" d="M19.5 16.5v-2m-2 0 2-2 2 2"/></g>
+</g></svg>
