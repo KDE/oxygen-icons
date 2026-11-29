@@ -1,2 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"><defs><style id="current-color-scheme">.ColorScheme-Text { color:#232629; }</style></defs><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M.5 16.5h1a1 1 0 0 0 1-1v-10c1.8-.7 3.8 1.8 5.5.8-.4 2.2-2.5 2.4-3.5 2.2" stroke="currentColor" class="ColorScheme-Text"/><path d="M12.5 16.5h-8v-6m0-6v-1h14v7" stroke="currentColor" class="ColorScheme-Text"/><path d="M8.5 16.5v-3h4v3" stroke="currentColor" class="ColorScheme-Text"/><rect x="9" y="5" width="2" height="2" fill="currentColor" stroke="none" opacity=".45" class="ColorScheme-Text"/><rect x="12" y="5" width="2" height="2" fill="currentColor" stroke="none" opacity=".45" class="ColorScheme-Text"/><rect x="15" y="5" width="2" height="2" fill="currentColor" stroke="none" opacity=".45" class="ColorScheme-Text"/><rect x="9" y="8" width="2" height="2" fill="currentColor" stroke="none" opacity=".45" class="ColorScheme-Text"/><rect x="12" y="8" width="2" height="2" fill="currentColor" stroke="none" opacity=".45" class="ColorScheme-Text"/><rect x="15" y="8" width="2" height="2" fill="currentColor" stroke="none" opacity=".45" class="ColorScheme-Text"/><rect x="6" y="12" width="2" height="2" fill="currentColor" stroke="none" opacity=".45" class="ColorScheme-Text"/><path d="M14.5 20.5l5-8" stroke="currentColor" class="ColorScheme-Text"/><circle cx="15.5" cy="13.5" r="1.1" stroke="currentColor" class="ColorScheme-Text"/><circle cx="19.5" cy="19.5" r="1.1" stroke="currentColor" class="ColorScheme-Text"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" version="1.1" id="svg10">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text { color:#232629; }</style>
+  </defs>
+  <path d="m 0.5,16.5 h 1 c 0.5522847,0 1,-0.447715 1,-1 V 4.5 C 4.3,3.8 6.3,6.3 8,5.3 7.6,7.5 5.5,7.7 4.5,7.5" stroke="currentColor" class="ColorScheme-Text" id="path1" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="m 13.5,16.5 h -9 v -7 m 0,-6 v -1 h 14 v 7" stroke="currentColor" class="ColorScheme-Text" id="path2" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="m 7.5,16.5 v -3 h 4 v 3" stroke="currentColor" class="ColorScheme-Text" id="path3" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="9" y="4" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect3" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="12" y="4" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect4" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="15" y="4" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect5" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="9" y="7" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect6" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="12" y="7" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect7" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="15" y="7" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect8" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="6" y="10" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect9" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="m 14.5,20.5 5,-8" stroke="currentColor" class="ColorScheme-Text" id="path9" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+  <circle cx="15.5" cy="13.5" r="1.1" stroke="currentColor" class="ColorScheme-Text" id="circle9" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+  <circle cx="19.5" cy="19.5" r="1.1" stroke="currentColor" class="ColorScheme-Text" id="circle10" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="6" y="4" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect10" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="6" y="7" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect11" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="6" y="13" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect12" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="9" y="10" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect13" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="12" y="10" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect14" style="stroke-linecap:round;stroke-linejoin:round"/>
+  <rect x="15" y="10" width="2" height="2" fill="currentColor" stroke="none" opacity="0.45" class="ColorScheme-Text" id="rect15" style="stroke-linecap:round;stroke-linejoin:round"/>
+</svg>
