@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" version="1.1" xml:space="preserve"><defs>
+     <style id="current-color-scheme" type="text/css">
+     .ColorScheme-Text { color:#232629; }
+     .ColorScheme-Highlight { color:#3daee9; }
+   </style>
+
+  
+
+  
+
+  </defs><g transform="translate(1,1)"><g transform="translate(0 4)"><path d="m3.5 15v-7.9116c0-.87724.71114-1.5884 1.5884-1.5884h1.6072-6.1943" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/><path transform="matrix(1.1666 0 0 1.1666 -3.4164 -.24972)" d="m14.3 15.24a2.5856 2.5856 151.28 01-2.3 1.2601h-.48181a3.0182 3.0182 45 01-3.0182-3.0182 3.0206 3.0206 135.73 013.0589-2.9818 2.9707 2.9707 45.568 012.9411 3h-5" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:.85716" stroke="currentColor" class="ColorScheme-Text"/><path transform="translate(0,2)" d="m16 6 5 8-1.4529-2.3246a1.2348 1.2348 0 00-2.0943 0l-1.4529 2.3246 5-8" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/></g><g transform="translate(0 -9.5)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"><path class="ColorScheme-Text" d="m18.05 16.31-3.0441 3.0154c-.18474.183-.46886.21966-.69388.08954l-.62352-.36055c-.22556-.13042-.33745-.39479-.2742-.64783l.13989-.55962c.06853-.27419.02796-.56433-.11316-.80912l-.32076-.55645c-.14112-.24478-.37172-.42504-.64308-.50269l-.55384-.15849c-.25042-.07166-.42308-.3009-.42308-.56174v-.7211c-1e-6-.26084.17265-.49008.42308-.56174l.55384-.15849c.27137-.07764.50196-.2579.64308-.50269l.32077-.55645c.14111-.24479.18169-.53492.11316-.80912l-.13988-.55962c-.06326-.25304.04865-.51741.2742-.64783l.62352-.36055c.22555-.13042.5101-.09529.69728.08609l.41396.40113c.20282.19654.47398.30641.7562.30642h.64152c.28222-7e-6.55338-.10988.7562-.30642l.41396-.40113c.18717-.18138.47173-.21651.69728-.08609l.62352.36055c.22556.13042.33745.3948.2742.64783l-.13988.55962c-.06854.27419-.02797.56433.11314.80912l.32077.55645c.14112.24478.37172.42504.64308.50269l.55384.15849c.25043.07166.42308.3009.42308.56174v.7211c0 .26084-.17266.49008-.42308.56174l-.55384.15849c-.27136.07765-.50196.2579-.64308.50269l-.32077.55645c-.14111.24479-.18168.53492-.11314.80912l.13988.55962c.06326.25304-.04865.51741-.2742.64783l-.62352.36055c-.22324.12908-.50583.08734-.68236-.10079 0 0-.4995-.56764-.4614-.49171m-1.9464-2.0748-.4094-.43767" stroke-linejoin="round" stroke="currentColor"/>
+<path class="ColorScheme-Text" d="m15.189 16.31a2.0232 2.0263 0 010-2.8655 2.0232 2.0263 0 012.8612 0 2.0232 2.0263 0 010 2.8655" stroke-linejoin="round" stroke="currentColor"/>
+
+</g></g></svg>
