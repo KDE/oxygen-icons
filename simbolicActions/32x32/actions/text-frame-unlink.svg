@@ -5,7 +5,7 @@
   </defs>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <g class="ColorScheme-Text" stroke="currentColor">
-      <path d="M3.5 5.5h8q1 0 1 1v13m-5 7h-5q-1 0-1-1v-19M21.5 5.5h8q1 0 1 1v19q0 1-1 1h-5m-5-11v-9" stroke="currentColor" class="ColorScheme-Text"/>
+      <path d="M8.5 26.5 H3.0 Q0.5 26.5 0.5 24.0 V8.0 Q0.5 5.5 3.0 5.5 H10.0 Q12.5 5.5 12.5 8.0 V19.5 M19.5 15.5 V8.0 Q19.5 5.5 22.0 5.5 H29.0 Q31.5 5.5 31.5 8.0 V24.0 Q31.5 26.5 29.0 26.5 H23.5" stroke="currentColor" class="ColorScheme-Text"/>
       <path d="M4.5 9.5h5m-5 3h4m-4 3h5m-5 3h3M22.5 9.5h5m-5 3h4m-4 3h5" opacity=".55" stroke="currentColor" class="ColorScheme-Text"/>
     </g>
     <g transform="translate(8 16)">
