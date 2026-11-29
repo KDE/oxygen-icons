@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#232629;} .ColorScheme-NegativeText {color:#720000;}</style>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g class="ColorScheme-Text" stroke="currentColor">
+      <path d="M2.5 3.5h5q1 0 1 1v8m-5 6h-2v-15 M14.5 3.5h6q1 0 1 1v13q0 1-1 1h-3m-4-8v-7" stroke="currentColor" class="ColorScheme-Text"/>
+      <path d="M3.5 6.5h3m-3 3h2m-2 3h3 M15.5 6.5h4m-4 3h3" opacity=".55" stroke="currentColor" class="ColorScheme-Text"/>
+    </g>
+    <g transform="translate(5.75 11) scale(.70)" stroke-width="1.43">
+      <path d="m8.3214 3.746 1.3943-1.3943c1.0982-1.0982 2.8665-1.0982 3.9648 0 1.0982 1.0982 1.0982 2.8665 1e-6 3.9648l-2.5871 2.5871c-1.0982 1.0982-2.8665 1.0982-3.9648-5e-7" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-Text" stroke="currentColor" transform="translate(1.5 -1.5) translate(8 8) scale(.8) translate(-8 -8)" stroke-width="1.7874999999999999"/>
+ <path d="m7.75 12.247-1.3943 1.3943c-1.0982 1.0982-2.8665 1.0982-3.9648 0-1.0982-1.0982-1.0982-2.8665-1e-7-3.9648l2.5871-2.5871c1.0982-1.0982 2.8665-1.0982 3.9648 4e-7" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-NegativeText" stroke="currentColor" transform="translate(-1.5 1.5) translate(8 8) scale(.8) translate(-8 -8)" stroke-width="1.7874999999999999"/>
+</g>
+  </g>
+</svg>
