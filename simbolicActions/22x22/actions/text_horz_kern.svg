@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" version="1.1">
+  <defs>
+    <style id="current-color-scheme" type="text/css">
+     .ColorScheme-Text { color:#232629; }
+     .ColorScheme-Highlight { color:#3daee9; }
+   </style>
+  </defs>
+  <g transform="translate(3.5 19.5) scale(1.2) translate(-5.5 -18.5)">
+    <path class="ColorScheme-Text" d="m8.8996 14.5h-1.3963c-1.1066 0-2.0036.89707-2.0036 2.0036.002 1.1046.89908 1.9984 2.0036 1.9963h.01253c1.648 0 2.9838-1.3359 2.9838-2.9838v-2.5163c0-.82841-.67155-1.5-1.5-1.5 0 0-1.2066 1e-6-1.8625 1e-6-.5757 0-.93063.30138-1.1374.6" style="fill:none;paint-order:fill markers stroke;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8333333333333334" stroke="currentColor"/>
+    <path class="ColorScheme-Text" d="m10.5 18.5v-3" style="fill:none;paint-order:fill markers stroke;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8333333333333334" stroke="currentColor"/>
+  </g>
+  <g transform="translate(13.5 19.5) scale(1.2) translate(-13.5 -18.5)">
+    <path class="ColorScheme-Text" d="m15.1 13.5h1.3963c1.1066 0 2.0036.99719 2.0036 2.5036-.0023 1.294-.89908 2.4984-2.0036 2.4963h-.01253c-1.648 0-2.9838-1.3359-2.9838-2.9838v-6.5163" style="fill:none;paint-order:fill markers stroke;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8333333333333334" stroke="currentColor"/>
+    <path class="ColorScheme-Text" d="m13.5 18.5v-3" style="fill:none;paint-order:fill markers stroke;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8333333333333334" stroke="currentColor"/>
+  </g>
+  <path class="ColorScheme-Highlight" d="M16.5 7.5l-1.6 1.6a.565685 .565685 0 0 0 0 .8l1.6 1.6" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="translate(7.5 4.5) translate(-14.74 -9.5)"/>
+  <path class="ColorScheme-Highlight" d="M16.5 7.5l-1.6 1.6a.565685 .565685 0 0 0 0 .8l1.6 1.6" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="translate(14.5 4.5) scale(-1 1) translate(-14.74 -9.5)"/>
+<path class="ColorScheme-Text" stroke="currentColor" stroke-linecap="round" opacity=".4" d="M10.5 7.5V20.5"/><path class="ColorScheme-Text" stroke="currentColor" stroke-linecap="round" opacity=".4" d="M12.5 7.5V20.5"/></svg>
