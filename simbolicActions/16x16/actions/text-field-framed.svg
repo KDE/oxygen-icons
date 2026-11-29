@@ -1,2 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><defs><style id="current-color-scheme">.ColorScheme-Text { color:#232629; }</style></defs><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path class="ColorScheme-Text" d="M3.0 2.5h10.0q1.5 0 1.5 1.5v8.0q0 1.5 -1.5 1.5h-10.0q-1.5 0 -1.5 -1.5v-8.0q0 -1.5 1.5 -1.5Z M3.5 3.5h9q1 0 1 1v7q0 1 -1 1h-9q-1 0 -1 -1v-7q0 -1 1 -1Z" fill-rule="evenodd" fill="currentColor" fill-opacity=".1" stroke="none"/><path d="M3.0 2.5h10.0q1.5 0 1.5 1.5v8.0q0 1.5 -1.5 1.5h-10.0q-1.5 0 -1.5 -1.5v-8.0q0 -1.5 1.5 -1.5Z" stroke="currentColor" class="ColorScheme-Text"/><path d="M3.5 5.5h4m-2 0v3" stroke="currentColor" class="ColorScheme-Text"/><path d="M9.5 5.5h3m-3 3h3m-9 3h7" opacity=".55" stroke="currentColor" class="ColorScheme-Text"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1" id="svg4">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text { color:#232629; }</style>
+  </defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g4">
+    <path class="ColorScheme-Text" d="m 2.9349946,2.9619718 10.1863494,0 c 0.934128,0 0.961755,0.4580026 0.961755,1.3740078 v 7.8238154 c 0,0.916005 -0.467064,0.878233 -1.401192,0.878233 l -9.7243772,0 c -0.9341279,0 -1.0180932,-0.458003 -1.0180932,-1.374008 V 4.3359796 c 0,-0.9160052 0.06143,-1.3740078 0.995558,-1.3740078 z M 3.8076923,3.877977 h 8.4071507 c 0.622752,0 0.934128,0.305335 0.934128,0.9160051 v 6.4120359 c 0,0.61067 -0.311376,0.916005 -0.934128,0.916005 H 3.8076923 c -0.6227519,0 -0.9341278,-0.305335 -0.9341278,-0.916005 V 4.7939821 c 0,-0.6106701 0.3113759,-0.9160051 0.9341278,-0.9160051 z" fill-rule="evenodd" fill="currentColor" fill-opacity="0.1" stroke="none" id="path1" style="stroke-width:0.999999"/>
+    <path d="M3.0 2.5h10.0q1.5 0 1.5 1.5v8.0q0 1.5 -1.5 1.5h-10.0q-1.5 0 -1.5 -1.5v-8.0q0 -1.5 1.5 -1.5Z" stroke="currentColor" class="ColorScheme-Text" id="path2"/>
+    <path d="M3.5 5.5h4m-2 0v3" stroke="currentColor" class="ColorScheme-Text" id="path3"/>
+    <path d="M9.5 5.5h3m-3 3h3m-9 3h7" opacity=".55" stroke="currentColor" class="ColorScheme-Text" id="path4"/>
+  </g>
+</svg>
