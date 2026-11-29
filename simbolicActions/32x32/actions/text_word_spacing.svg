@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <style id="current-color-scheme">
+      .ColorScheme-Text { color:#232629; }
+      .ColorScheme-Highlight { color:#3daee9; }
+    </style>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="ColorScheme-Text" stroke="currentColor" d="M4.5 17.5v8m0-11v.25m4 2.75v8m0-5a3 3 0 0 1 6 0v5m6-8v8m0-11v.25m6 .75V23a2.5 2.5 0 0 0 2.5 2.5h.5m-5-8h5"/>
+    <path class="ColorScheme-Highlight" stroke="currentColor" d="M12 4.5 9.4 7.1q-.4.4 0 .8l2.6 2.6m8-6 2.6 2.6q.4.4 0 .8L20 10.5"/>
+  </g>
+</svg>
