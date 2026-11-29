@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style id="current-color-scheme" type="text/css">
+      .ColorScheme-Text { color:#232629; }
+      .ColorScheme-Highlight { color:#3daee9; }
+    </style>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g class="ColorScheme-Text" stroke="currentColor">
+      <path d="M2.5 2.5h4v5m-4 5h-1v-10m9 0h4v10h-2m-3-7v-3" stroke="currentColor" class="ColorScheme-Text"/>
+      <path d="M3.5 5.5h1m-1 2h1m7-2h1" opacity=".55" stroke="currentColor" class="ColorScheme-Text"/>
+    </g>
+    <g transform="translate(3.5 7) scale(.55)" stroke-width="1.82">
+      <path d="m8.3214 3.746 1.3943-1.3943c1.0982-1.0982 2.8665-1.0982 3.9648 0 1.0982 1.0982 1.0982 2.8665 1e-6 3.9648l-2.5871 2.5871c-1.0982 1.0982-2.8665 1.0982-3.9648-5e-7" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-Highlight" stroke="currentColor"/>
+      <path d="m7.75 12.247-1.3943 1.3943c-1.0982 1.0982-2.8665 1.0982-3.9648 0-1.0982-1.0982-1.0982-2.8665-1e-7-3.9648l2.5871-2.5871c1.0982-1.0982 2.8665-1.0982 3.9648 4e-7" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-Highlight" stroke="currentColor"/>
+    </g>
+  </g>
+</svg>
