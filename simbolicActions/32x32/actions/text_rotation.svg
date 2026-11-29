@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg5">
+  <defs id="defs1">
+    <style id="current-color-scheme" type="text/css">
+     .ColorScheme-Text { color:#232629; }
+     .ColorScheme-Highlight { color:#3daee9; }
+   </style>
+  </defs>
+  <g transform="matrix(1.45,0,0,1.45,-2.7,-6.475)" id="g2">
+    <path class="ColorScheme-Text" d="M 8.8996,14.5 H 7.5033 c -1.1066,0 -2.0036,0.89707 -2.0036,2.0036 0.002,1.1046 0.89908,1.9984 2.0036,1.9963 h 0.01253 c 1.648,0 2.9838,-1.3359 2.9838,-2.9838 v -2.309203 c 0,-0.82841 -0.67155,-1.500001 -1.5,-1.5 l -1.8625,1e-6 c -0.5757,0 -0.93063,0.30138 -1.1374,0.6" style="fill:none;stroke-width:0.689655;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke" stroke="currentColor" id="path1"/>
+    <path class="ColorScheme-Text" d="m 10.5,18.5 v -3" style="fill:none;stroke-width:0.689655;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke" stroke="currentColor" id="path2"/>
+  </g>
+  <g transform="matrix(1.3246409,0.58976813,-0.58976813,1.3246409,11.566676,-14.040777)" id="g4">
+    <path class="ColorScheme-Text" d="m 15.380508,14.130031 h 1.3963 c 1.1066,0 2.0036,0.99719 2.0036,2.5036 -0.0023,1.294 -0.983232,2.309391 -2.365757,2.308341 -1.382525,-0.001 -2.634173,-1.147941 -2.634173,-2.795841 l 0,-6.5162996" style="fill:none;stroke-width:0.689655;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke" stroke="currentColor" id="path3"/>
+    <path class="ColorScheme-Text" d="m 13.780508,19.130031 v -3" style="fill:none;stroke-width:0.689655;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke" stroke="currentColor" id="path4"/>
+  </g>
+  <path class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m 28.11815,23.319697 c -2.482821,3.173827 -6.460792,3.535628 -9.638192,2.186592 M 20,23.5 17,23.487064 c -0.339863,-0.007 -0.513285,0.159463 -0.520267,0.499322 L 16.5,27" id="path5"/>
+</svg>
