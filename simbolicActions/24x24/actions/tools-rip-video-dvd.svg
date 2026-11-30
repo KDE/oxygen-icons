@@ -1,9 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
- <defs><style id="current-color-scheme">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style></defs>
- <g transform="translate(1,1)"><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round">
-  <path d="M10.5 18.5a8 8 0 1 1 8-8.5" stroke="currentColor" class="ColorScheme-Text"/>
-  <circle cx="10.5" cy="10.5" r="1.5" stroke="currentColor" class="ColorScheme-Text"/>
-  <path stroke-width=".8" d="M5.5 6h.8a1.25 1.25 0 0 1 0 2.5h-.8zm3.5 0 1 2.5L11 6m1.5 0h.8a1.25 1.25 0 0 1 0 2.5h-.8z" stroke="currentColor" class="ColorScheme-Text"/>
- </g>
-<g class="ColorScheme-Highlight" stroke="currentColor" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="12.5" y="12.5" width="8" height="7" rx="1" fill="currentColor" fill-opacity=".08" class="ColorScheme-Highlight" stroke="currentColor"/><path d="M15.5 14.5l2.5 1.5-2.5 1.5zm-1.5-1h.1m4.8 0h.1m-5 5h.1m4.8 0h.1" stroke="currentColor" class="ColorScheme-Highlight"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" version="1.1" id="svg3">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
+  </defs>
+  <g transform="translate(1,1)"><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" id="g2">
+    <path d="M 10.5,18.5 C 4.3520634,18.48798 0.82258797,12.03794 3.2979992,7.0123831 M 7.1165229,3.2360608 C 9.30527,2.1976159 11.784033,2.2797368 13.869922,3.2361584 m 4.384642,5.2006093 C 18.38214,8.9327466 18.465838,9.4545042 18.5,10" stroke="currentColor" class="ColorScheme-Text" id="path1"/>
+    <circle cx="10.5" cy="10.5" r="1.5" stroke="currentColor" class="ColorScheme-Text" id="circle1"/>
+    <path stroke-width="0.8" d="m 4.5,4.5 h 1.1743022 c 2.44591,5.911e-4 2.44591,3.5005911 0,3.5 H 4.5 Z m 4.520425,0 1.467878,3.5 1.467878,-3.5 M 14.5,4.5 h 1.174303 c 2.44591,5.911e-4 2.44591,3.5005911 0,3.5 H 14.5 Z" stroke="currentColor" class="ColorScheme-Text" id="path2" style="stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"/>
+  </g>
+  <g class="ColorScheme-Highlight" stroke="currentColor" fill="none" stroke-linejoin="round" stroke-linecap="round" id="g3">
+    <rect x="12.5" y="12.5" width="8" height="7" rx="1" fill="currentColor" fill-opacity=".08" class="ColorScheme-Highlight" stroke="currentColor" id="rect2"/>
+    <path d="M15.5 14.5l2.5 1.5-2.5 1.5zm-1.5-1h.1m4.8 0h.1m-5 5h.1m4.8 0h.1" stroke="currentColor" class="ColorScheme-Highlight" id="path3"/>
+  </g>
+</g></svg>
