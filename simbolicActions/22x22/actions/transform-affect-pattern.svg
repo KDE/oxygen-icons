@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" version="1.1" id="svg4">
+  <defs id="defs2">
+    <style id="current-color-scheme">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
+  <pattern id="checker" width="4" height="4" patternUnits="userSpaceOnUse" class="ColorScheme-Text"><path fill="currentColor" opacity=".38" d="M0 0h2v2H0zm2 2h2v2H2z"/></pattern>
+  </defs>
+  <path fill="url(#checker)" d="M3.5 3.5h14q2 0 2 2v11h-5v-6q0-1-1-1h-10z" id="path2" style="fill:url(#checker)"/>
+  <path class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M3.5 3.5h14q2 0 2 2v11m-16-7h10q1 0 1 1v6" id="path3"/>
+  <path class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M3.5 15.5h4m0-2 1.7 1.7q.3.3 0 .6l-1.7 1.7" id="path4"/>
+</svg>
