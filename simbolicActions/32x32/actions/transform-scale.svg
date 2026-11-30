@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg6">
+  <defs id="defs1">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }
+.ColorScheme-Highlight { color:#3daee9; }</style>
+    <g id="transform-node">
+      <g transform="translate(-11.603 -11.192)" id="g1">
+        <path class="ColorScheme-Highlight" d="m16.703 15.692h2.5493c.41459 0 .75068.33609.75068.75068v2.4696c0 .43064-.34911.77975-.77975.77975h-2.3405c-.43064 0-.77975-.34911-.77975-.77975v-2.6202c0-.33137.26863-.6.6-.6z" stroke="currentColor" style="fill:none;paint-order:fill markers stroke;stroke-linecap:round;stroke-linejoin:round" id="path1"/>
+      </g>
+    </g>
+  </defs>
+  <path class="ColorScheme-Text" d="m 7.5,5.5 h 16 m 3,2 v 17 m -2,2 h -17 m -2,-2 v -17" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1, 3" stroke-opacity="0.5" id="path2"/>
+  <use xlink:href="#transform-node" transform="translate(-1,20)" id="use3"/>
+  <use xlink:href="#transform-node" transform="translate(20,20)" id="use4"/>
+  <use xlink:href="#transform-node" transform="translate(20,-1)" id="use1"/>
+  <path class="ColorScheme-Text" fill="none" stroke="currentColor" opacity="0.5" stroke-linecap="round" stroke-linejoin="round" d="M 16.5,13 V 6 C 16.5,5.6666667 16.333333,5.5 16,5.5 H 7.9128148 M 5.5,8 v 8 c 0,0.333333 0.1666667,0.5 0.5,0.5 h 7" id="path3"/>
+  <path class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m 12.5,12.5 7,7 m 2,-2 V 21 c 0,0.333333 -0.166667,0.5 -0.5,0.5 h -3.5" id="path4"/>
+  <use xlink:href="#transform-node" transform="translate(-1,-1)" id="use2"/>
+</svg>
