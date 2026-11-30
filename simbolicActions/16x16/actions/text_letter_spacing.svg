@@ -1,26 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1" id="svg7">
-  <defs id="defs1">
-    <style id="current-color-scheme">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1" id="svg7" xml:space="preserve"><defs id="defs1"><style id="current-color-scheme">
       .ColorScheme-Text { color:#232629; }
       .ColorScheme-Highlight { color:#3daee9; }
-    </style>
-  </defs>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="g7">
-    <g transform="translate(1.5 10) scale(0.7) translate(-5.5 -18.5)" id="g2">
-      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.4285714285714286" d="M 8.8996,14.5 H 7.5033 c -1.1066,0 -2.0036,0.89707 -2.0036,2.0036 0.002,1.1046 0.89908,1.9984 2.0036,1.9963 h 0.01253 c 1.648,0 2.9838,-1.3359 2.9838,-2.9838 v -1.5163 c 0,-0.82841 -0.67155,-1.5 -1.5,-1.5 l -1.8625,10e-7 c -0.5757,0 -0.93063,0.30138 -1.1374,0.6" id="path1"/>
-      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.4285714285714286" d="m 10.5,18.5 v -3" id="path2"/>
-    </g>
-    <g transform="translate(6.5 10) scale(0.7) translate(-13.5 -19.5)" id="g4">
-      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.4285714285714286" d="m 15.1,14.5 h 1.3963 c 1.1066,0 2.0036,0.99719 2.0036,2.5036 -0.0023,1.294 -0.89908,2.4984 -2.0036,2.4963 h -0.01253 c -1.648,0 -2.9838,-1.3359 -2.9838,-2.9838 V 9.9998" id="path3"/>
-      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.4285714285714286" d="m 13.5,19.5 v -3" id="path4"/>
-    </g>
-    <g transform="translate(12 10) scale(0.7) translate(-19.5 -26.5)" id="g5">
-      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1.4285714285714286" d="m 23.5,25.25 v 0.3125 c 0,0.517767 -0.419733,0.9375 -0.9375,0.9375 h -1.5 C 20.199555,26.5 19.5,25.800445 19.5,24.9375 v -2.875 C 19.5,21.199555 20.199555,20.5 21.0625,20.5 h 1.5 c 0.517767,0 0.9375,0.419733 0.9375,0.9375 V 21.75" id="path5"/>
-    </g>
-    <g class="ColorScheme-Highlight" stroke="currentColor" fill="none" stroke-linecap="round">
-      <path d="M1.5 13.5H14.5" opacity=".55" stroke="currentColor" class="ColorScheme-Highlight"/>
-      <path d="M1.5 12.5v2 M7.5 12.5v2 M14.5 12.5v2" stroke="currentColor" class="ColorScheme-Highlight"/>
-    </g>
-  </g>
-</svg>
+    </style><style id="current-color-scheme-9">.ColorScheme-Text{color:#232629}</style></defs><g fill="none" stroke-linecap="round" stroke-linejoin="round" id="g8"><g transform="translate(1.5 10) scale(0.7) translate(-5.5 -18.5)" id="g2"/><g transform="translate(6.5 10) scale(0.7) translate(-13.5 -19.5)" id="g4"/><g transform="translate(12 10) scale(0.7) translate(-19.5 -26.5)" id="g5"/><g class="ColorScheme-Highlight" stroke="currentColor" fill="none" stroke-linecap="round" id="g7"><path d="M1.5 13.5H14.5" opacity=".55" stroke="currentColor" class="ColorScheme-Highlight" id="path6"/><path d="M1.5 12.5v2 M7.5 12.5v2 M14.5 12.5v2" stroke="currentColor" class="ColorScheme-Highlight" id="path7"/></g></g><g id="g9" transform="translate(0,1)"><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g3"><path d="m 1.5,4.5 h 2 q 1,0 1,1 v 3 m 0,-2 h -2 a 1,1 0 0 0 0,2 h 1" stroke="currentColor" class="ColorScheme-Text" id="path1-3"/><path d="m 6.5,2.5 v 5 q 0,1 1,1 h 1 a 1,1 0 0 0 1,-1 v -2 a 1,1 0 0 0 -1,-1 h -1" stroke="currentColor" class="ColorScheme-Text" id="path2-7"/><path d="m 14.5,4.5 h -2 q -1,0 -1,1 v 2 q 0,1 1,1 h 2" stroke="currentColor" class="ColorScheme-Text" id="path3-4"/></g></g></svg>
