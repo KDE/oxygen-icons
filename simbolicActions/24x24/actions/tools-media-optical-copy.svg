@@ -1,9 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
- <defs><style id="current-color-scheme">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style></defs>
- <g transform="translate(1,1)"><g fill="none" stroke-linecap="round">
-  <path class="ColorScheme-Text" stroke="currentColor" d="M5.5 15.5A7 7 0 1 1 15.5 5.5 M9 7.5a1.5 1.5 0 1 0 0 3"/>
-  <circle class="ColorScheme-Highlight" stroke="currentColor" fill="currentColor" fill-opacity=".08" cx="13.5" cy="13.5" r="6.5"/>
-  <circle class="ColorScheme-Highlight" stroke="currentColor" cx="13.5" cy="13.5" r="1.25"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" version="1.1" id="svg2">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
+  </defs>
+  <g transform="translate(1,1)"><g fill="none" stroke-linecap="round" id="g2" transform="translate(0.5,0.5)">
+    <circle class="ColorScheme-Highlight" stroke="currentColor" fill="currentColor" fill-opacity="0.08" cx="13.5" cy="13.5" r="6.5" id="circle1"/>
+    <circle class="ColorScheme-Highlight" stroke="currentColor" cx="13.5" cy="13.5" r="1.25" id="circle2"/>
+    <path class="ColorScheme-Text" stroke="currentColor" fill="currentColor" fill-opacity="0.08" id="circle3" style="fill:none;stroke-opacity:1" d="M 5.1494108,13.560093 A 6.5,6.5 0 0 1 1.0532629,6.66959 6.5,6.5 0 0 1 6.7618716,1.0420463 6.5,6.5 0 0 1 13.59309,5.2363182"/>
+    <path class="ColorScheme-Text" stroke="currentColor" id="circle4" style="fill:none;stroke-opacity:1" d="M 6.875,8.5825318 A 1.25,1.25 0 0 1 6.2547566,7.3910553 1.25,1.25 0 0 1 7.0724748,6.3253842 1.25,1.25 0 0 1 8.3838834,6.6161165"/>
+  </g>
 </g></svg>
