@@ -1,1 +1,10 @@
-im-user.svg
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style></defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="7.5" cy="8.5" r="3" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M2.5 15.5h10m-5-4v7l-4 5m4-5 4 5" stroke="currentColor" class="ColorScheme-Text"/>
+    <ellipse cx="22" cy="15.5" rx="7.5" ry="5" fill="currentColor" fill-opacity=".08" class="ColorScheme-Text" stroke="currentColor"/>
+  </g>
+  <path class="ColorScheme-Highlight" fill="none" stroke="currentColor" d="M12.5 15.5h2"/>
+</svg>
