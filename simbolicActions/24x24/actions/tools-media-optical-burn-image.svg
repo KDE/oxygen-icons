@@ -1,9 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
- <defs><style id="current-color-scheme">.ColorScheme-Text{color:#232629}.ColorScheme-NegativeText{color:#720000}</style></defs>
- <g transform="translate(1,1)"><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round">
-  <path d="M11 19.5H3.5V3.5h10q2 0 2 2v4" stroke="currentColor" class="ColorScheme-Text"/>
-  <circle cx="8" cy="11.5" r="3.5" stroke="currentColor" class="ColorScheme-Text"/><circle cx="8" cy="11.5" r=".8" stroke="currentColor" class="ColorScheme-Text"/>
- </g>
- <path class="ColorScheme-NegativeText" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-linejoin="round" d="M16.5 20.5a3.5 3.5 0 0 1-3.5-3.5q0-2 1.7-3.5 0 1.4.9 1.8 1.3-1.5.9-3.8Q20 14 20 17a3.5 3.5 0 0 1-3.5 3.5z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" version="1.1" id="svg2">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text{color:#232629}.ColorScheme-NegativeText{color:#720000}</style>
+  </defs>
+  <g transform="translate(1,1)"><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" id="g2">
+    <path d="M 11,19.5 H 2.5489653 A 1.0489653,1.0489653 45 0 1 1.5,18.451035 V 2.5489653 A 1.0489653,1.0489653 135 0 1 2.5489653,1.5 H 13.5 c 1.333333,0 2,0.6666667 2,2 v 6" stroke="currentColor" class="ColorScheme-Text" id="path1"/>
+    <circle cx="8.4000015" cy="8.5" r="5.2642112" stroke="currentColor" class="ColorScheme-Text" id="circle1" style="stroke-width:1"/>
+    <circle cx="8.4000015" cy="8.5" r="1.2032484" stroke="currentColor" class="ColorScheme-Text" id="circle2" style="stroke-width:1"/>
+  </g>
+  <path class="ColorScheme-NegativeText" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-linejoin="round" d="M16.5 20.5a3.5 3.5 0 0 1-3.5-3.5q0-2 1.7-3.5 0 1.4.9 1.8 1.3-1.5.9-3.8Q20 14 20 17a3.5 3.5 0 0 1-3.5 3.5z" id="path2"/>
 </g></svg>
