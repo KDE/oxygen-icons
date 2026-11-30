@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" version="1.1" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme">.ColorScheme-Text{color:#232629}</style>
- </defs>
- <g class="ColorScheme-Text" transform="translate(-1)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="m8.5 3.5v10m-2.5-9.5 2.1-2.1c.22092-.22091.57908-.22091.8 0l2.1 2.1m-5 9 2.1 2.1c.22092.22091.57908.22091.8 0l2.1-2.1m-7.5-4.5h10m-9.5-2.5-2.1 2.1c-.22091.22092-.22091.57908 0 .8l2.1 2.1m9-5 2.1 2.1c.22091.22092.22091.57908 0 .8l-2.1 2.1" stroke="currentColor"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" version="1.1" viewBox="0 0 16 16" id="svg1">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text{color:#232629}</style>
+  </defs>
+  <g class="ColorScheme-Text" transform="translate(-1)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g1">
+    <path class="ColorScheme-Text" d="M 8.5,3.6953403 V 13.30466 M 5.9121671,3.8419008 8.0859467,1.6681212 c 0.2286817,-0.2286713 0.5994249,-0.2286713 0.8281066,0 l 2.1737797,2.1737796 m -5.1756659,9.3161982 2.1737796,2.17378 c 0.2286817,0.228671 0.5994249,0.228671 0.8281066,0 l 2.1737797,-2.17378 M 3.6953403,8.5 H 13.30466 M 3.8419008,5.9121671 1.6681212,8.0859467 c -0.2286713,0.2286817 -0.2286713,0.5994249 0,0.8281066 l 2.1737796,2.1737797 m 9.3161982,-5.1756659 2.17378,2.1737796 c 0.228671,0.2286817 0.228671,0.5994249 0,0.8281066 l -2.17378,2.1737797" stroke="currentColor" id="path1"/>
+  </g>
 </svg>
