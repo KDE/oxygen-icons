@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style>
+    <linearGradient id="arrow-fill" class="ColorScheme-Text" x1="14" y1="12" x2="14" y2="26.806046" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="currentColor" stop-opacity=".1"/>
+      <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="url(#arrow-fill)" fill-opacity=".1" d="m 6.5,27.5 c 1.7457652,0 2,-0.895431 2,-2 v -10 H 4.4 C 3.5404999,15.498913 3.0827288,14.485713 3.65,13.84 l 8.09,-9.17 c 0.399163,-0.4667692 1.120837,-0.4667692 1.52,0 l 8.09,9.17 c 0.567271,0.645713 0.1095,1.658913 -0.75,1.66 h -4.1 v 10 c 0,2.095197 2.772574,0.942358 3.920171,2.188495" stroke="currentColor" class="ColorScheme-Text"/>
+    <circle cx="24.5" cy="24" r="5.5" fill="currentColor" fill-opacity=".1" stroke="none" class="ColorScheme-Text"/>
+    <path d="m 23,18.71 c -3.355386,0.954795 -4.468206,3.904785 -3.86358,6.475074 m 1.283751,2.503421 c 1.081258,1.221456 2.749352,2.047534 4.847058,1.753855 C 32.016275,28.497484 31.37228,18.493378 24.5,18.5 v 5.1 c 0,0.266667 0.11,0.473333 0.33,0.62 L 27,25.67" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+</svg>
