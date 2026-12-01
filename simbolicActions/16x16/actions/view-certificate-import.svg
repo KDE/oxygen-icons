@@ -2,14 +2,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
   <defs>
     <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
-    <linearGradient id="fade" x1="0" x2="0" y1="13.5" y2="9.5" gradientUnits="userSpaceOnUse">
-      <stop class="ColorScheme-Highlight" offset="0" stop-color="currentColor"/>
-      <stop class="ColorScheme-Highlight" offset="1" stop-color="currentColor" stop-opacity="0"/>
+    <linearGradient id="arrow-stroke" class="ColorScheme-Highlight" x1="16.209917" x2="16.209917" y1="16.68391" y2="10.054253" gradientUnits="userSpaceOnUse">
+      <stop class="ColorScheme-Highlight" offset="0" stop-color="currentColor" id="stop1"/>
+      <stop class="ColorScheme-Highlight" offset="1" stop-color="currentColor" stop-opacity="0" id="stop2"/>
+    </linearGradient>
+<linearGradient id="arrow-fill" class="ColorScheme-Highlight" x1="23.924582" x2="17" y1="21.430704" y2="21.430704" gradientUnits="userSpaceOnUse">
+      <stop class="ColorScheme-Highlight" offset="0" stop-color="currentColor" stop-opacity=".1" id="stop3"/>
+      <stop class="ColorScheme-Highlight" offset="1" stop-color="currentColor" stop-opacity="0" id="stop4"/>
     </linearGradient>
   </defs>
   <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M2.5 8.5v-4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-2" stroke="currentColor" class="ColorScheme-Text"/>
-    <path d="M8.5 5.5h4m-4 2h3M4.5 6.5a1 1 0 0 1 2 0m-3 0h4v3h-4Z" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M2.5 5.5v-2a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-1" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M4.5 6.5v-1a.5.5 0 0 1 1 0v1M3.5 6.5h3v2h-3Z" stroke="currentColor" class="ColorScheme-Text"/>
+    <path opacity=".6" d="M8.5 5.5h4" stroke="currentColor" class="ColorScheme-Text"/>
+    
   </g>
-  <path fill="url(#fade)" fill-opacity=".08" stroke="url(#fade)" stroke-linecap="round" stroke-linejoin="round" d="M1.5 7.5v2a1 1 0 0 0 1 1h4v-2l3.5 3.5-3.5 3v-2h-4"/>
+  <path class="ColorScheme-Highlight" fill="url(#arrow-fill)" fill-opacity=".1" stroke="url(#arrow-stroke)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(-7.25 1.25) scale(.5)" d="m 17.5,10.232764 0.02214,5.814651 A 4.4696052,4.4696052 44.890908 0 0 21.991715,20.5 h 5.461383 C 28.583571,20.5 29.5,19.583571 29.5,18.453098 v -0.491587 c 0,-0.734131 0.881998,-1.107965 1.409546,-0.597434 L 35.7,22 c 0.280136,0.274476 0.280136,0.725524 0,1 l -4.790454,4.635923 C 30.381998,28.146454 29.5,27.77262 29.5,27.038489 V 26.546902 C 29.5,25.416429 28.583571,24.5 27.453098,24.5 h -9.93338"/>
 </svg>
