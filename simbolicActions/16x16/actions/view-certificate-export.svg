@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1" id="svg4">
+  <defs id="defs1">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style>
+    <linearGradient id="arrow-stroke" class="ColorScheme-Text" x1="16.209917" x2="16.209917" y1="16.68391" y2="10.054253" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.5,0,0,0.5,-2.25,1.25)">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" id="stop1"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0" id="stop2"/>
+    </linearGradient>
+    <linearGradient id="arrow-fill" class="ColorScheme-Text" x1="23.924582" x2="17" y1="21.430704" y2="21.430704" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.5,0,0,0.5,-2.25,1.25)">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity=".1" id="stop3"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0" id="stop4"/>
+    </linearGradient>
+  </defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g3">
+    <path d="M 0.5,9.3197183 V 2.5 c 0,-0.5522847 0.44771525,-1 1,-1 h 12 c 0.552285,0 1,0.4477153 1,1 v 5.4844371" stroke="currentColor" class="ColorScheme-Text" id="path1"/>
+    <path d="m 3.5,5.5 v -1 c 0,-1.5310881 2,-1.1859009 2,0 v 1 m -3,0 h 4 v 3 h -4 z" stroke="currentColor" class="ColorScheme-Text" id="path2"/>
+    <path opacity="0.6" d="m 8.5,4.5 h 4" stroke="currentColor" class="ColorScheme-Text" id="path3"/>
+    <path opacity="0.6" d="m 8.5,6.5 h 4" stroke="currentColor" class="ColorScheme-Text" id="path5"/>
+  </g>
+  <path class="ColorScheme-Text" fill="url(#arrow-fill)" fill-opacity="0.1" stroke="url(#arrow-stroke)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 0.5,4.8199031 0.51107,9.2737075 C 0.5157573,10.504624 1.5149318,11.5 2.7458575,11.5 H 11.476549 C 12.041786,11.5 12.5,11.041786 12.5,10.476549 v -0.245793 c 0,-0.367066 0.45237,-0.5652321 0.704773,-0.2987175 L 15.4,12.25 c 0.140068,0.137238 0.140068,0.362762 0,0.5 l -2.195227,2.317961 C 12.940999,15.323227 12.5,15.13631 12.5,14.769244 V 14.523451 C 12.5,13.958215 12.041786,13.5 11.476549,13.5 h -4.96669" id="path4" style="fill:url(#arrow-fill);stroke:url(#arrow-stroke);stroke-width:1;stroke-dasharray:none"/>
+</svg>
