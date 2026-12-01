@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg8">
+  <defs id="defs4">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
+    <linearGradient id="arrow-stroke" class="ColorScheme-Highlight" x1="17.29014" x2="6.6179886" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop class="ColorScheme-Highlight" offset="0" stop-color="currentColor" id="stop1"/>
+      <stop class="ColorScheme-Highlight" offset="1" stop-color="currentColor" stop-opacity="0" id="stop2"/>
+    </linearGradient>
+    <linearGradient id="arrow-fill" class="ColorScheme-Highlight" x1="20.535212" x2="16.7363" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop class="ColorScheme-Highlight" offset="0" stop-color="currentColor" stop-opacity=".1" id="stop3"/>
+      <stop class="ColorScheme-Highlight" offset="1" stop-color="currentColor" stop-opacity="0" id="stop4"/>
+    </linearGradient>
+  </defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g6">
+    <path d="m 4.5,20.5 v -12 c 0,-1.1045695 0.8954305,-2 2,-2 h 19 c 2.209139,0 4,1.790861 4,4 v 5" id="path4" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="m 8.5,13.5 v -2 a 2,2 0 0 1 4,0 v 2" id="path5" stroke="currentColor" class="ColorScheme-Text"/>
+    <rect x="7.5" y="13.5" width="6" height="5" rx="1" fill="currentColor" fill-opacity="0.1" id="rect5" ry="1" class="ColorScheme-Text" stroke="currentColor"/>
+    <path opacity=".6" d="M17.5 11.5h7m-7 3h6m-6 3h3" id="path6" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g7" transform="translate(0,-1)">
+    <rect x="3.5" y="21.5" width="10" height="8" rx="1" fill="currentColor" fill-opacity="0.1" id="rect6" ry="1" class="ColorScheme-Text" stroke="currentColor"/>
+    <path d="m 3.5,25.5 h 10 m -8,-2 h 1 m -1,4 h 1" id="path7" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+  <path class="ColorScheme-Highlight" fill="url(#arrow-fill)" fill-opacity="0.1" stroke="url(#arrow-stroke)" stroke-linecap="round" stroke-linejoin="round" d="m 17.5,20.5 h 4.953098 C 23.583571,20.5 24.5,19.583571 24.5,18.453098 v -0.491587 c 0,-0.734131 0.881998,-1.107965 1.409546,-0.597434 L 30.7,22 c 0.280136,0.274476 0.280136,0.725524 0,1 l -4.790454,4.635923 C 25.381998,28.146454 24.5,27.77262 24.5,27.038489 V 26.546902 C 24.5,25.416429 23.583571,24.5 22.453098,24.5 H 3.9620616" id="path8"/>
+</svg>
