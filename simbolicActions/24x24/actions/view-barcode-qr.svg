@@ -1,13 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
   <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style></defs>
-  <g transform="translate(1,1)"><g class="ColorScheme-Text" fill="none" stroke="currentColor">
-    <rect x="2.5" y="2.5" width="5" height="5" rx=".8" stroke="currentColor" class="ColorScheme-Text"/>
-    <rect x="14.5" y="2.5" width="5" height="5" rx=".8" stroke="currentColor" class="ColorScheme-Text"/>
-    <rect x="2.5" y="14.5" width="5" height="5" rx=".8" stroke="currentColor" class="ColorScheme-Text"/>
-  </g>
-  <g class="ColorScheme-Text" fill="currentColor">
-    <path d="M4 4h2v2H4ZM16 4h2v2h-2ZM4 16h2v2H4Z" fill="currentColor" class="ColorScheme-Text"/>
-    <path d="M9 2h3v1H9Zm1 3h2v3h-1V6h-1ZM2 9h3v1H2Zm4 1h2v2H6Zm3-1h2v1H9Zm3 0h1v3h-2v-1h1Zm3 0h2v1h-2Zm3 1h2v2h-1v-1h-1ZM3 12h2v1H3Zm5 1h2v2H9v2H8Zm3 2h2v2h-2Zm3-3h3v1h-2v2h-1Zm4 2h2v2h-2Zm-4 3h2v3h-2Zm3 0h2v1h-2Zm2 2h1v1h-1Zm-9-1h2v2h-2Z" fill="currentColor" class="ColorScheme-Text"/>
-  </g>
+  <g transform="translate(1,1)"><path class="ColorScheme-Text" fill="currentColor" transform="translate(3 3) scale(.5)" d="M0 0h14v2h-14ZM16 0h2v2h-2ZM20 0h2v2h-2ZM24 0h2v2h-2ZM28 0h2v2h-2ZM0 2h2v10h-2ZM12 2h2v10h-2ZM18 2h4v2h-4ZM4 4h6v6h-6ZM16 4h2v4h-2ZM22 4h8v2h-8ZM22 6h4v2h-4ZM16 8h8v2h-8ZM28 8h2v4h-2ZM16 10h10v2h-10ZM0 12h14v2h-14ZM18 12h10v2h-10ZM16 14h2v4h-2ZM20 14h2v2h-2ZM0 16h2v2h-2ZM10 16h4v2h-4ZM24 16h2v2h-2ZM6 18h2v6h-2ZM28 18h2v2h-2ZM0 20h4v2h-4ZM10 20h12v2h-12ZM24 20h6v2h-6ZM12 22h8v2h-8ZM22 22h4v2h-4ZM28 22h2v2h-2ZM0 24h2v2h-2ZM4 24h4v2h-4ZM12 24h12v2h-12ZM4 26h2v2h-2ZM8 26h2v2h-2ZM12 26h8v2h-8ZM22 26h4v2h-4ZM0 28h6v2h-6ZM8 28h4v2h-4ZM18 28h8v2h-8ZM28 28h2v2h-2Z"/>
 </g></svg>
