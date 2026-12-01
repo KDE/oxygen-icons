@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style>
+    <linearGradient id="arrow-fill" class="ColorScheme-Text" x1="0" x2="0" y1="5.5" y2="8.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="currentColor" stop-opacity=".13539296"/>
+      <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.5 9.5v3a1 1 0 0 1-1 1h-10a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h6" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M4.5 9.5q-2-.5-1-2.5t2-2q1 0 2 2t-1 2.5m-1-2v4" stroke="currentColor" class="ColorScheme-Text"/>
+    <path opacity=".35" d="M3.5 11.5h8" stroke="currentColor" class="ColorScheme-Text"/>
+    <path fill="url(#arrow-fill)" fill-opacity=".1" d="M10.5 8.5v-3H9l3-3 3 3h-1.5v3" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+</svg>
