@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style>
+  </defs>
+  <g transform="translate(1,1)"><path class="ColorScheme-Text" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-linejoin="round" d="M9.5 4.5h3v5h5v3h-5v5h-3v-5h-5v-3h5Z"/>
+</g></svg>
