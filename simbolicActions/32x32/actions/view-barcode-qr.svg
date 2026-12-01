@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style></defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor">
+    <rect x="5.5" y="5.5" width="6" height="6" rx="1" stroke="currentColor" class="ColorScheme-Text"/>
+    <rect x="19.5" y="5.5" width="6" height="6" rx="1" stroke="currentColor" class="ColorScheme-Text"/>
+    <rect x="5.5" y="19.5" width="6" height="6" rx="1" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+  <g class="ColorScheme-Text" fill="currentColor">
+    <rect x="7" y="7" width="3" height="3" rx=".45" fill="currentColor" class="ColorScheme-Text"/>
+    <rect x="21" y="7" width="3" height="3" rx=".45" fill="currentColor" class="ColorScheme-Text"/>
+    <rect x="7" y="21" width="3" height="3" rx=".45" fill="currentColor" class="ColorScheme-Text"/>
+    <path d="M14 5h1v1h-1ZM16 5h1v1h-1ZM17 5h1v1h-1ZM14 6h1v1h-1ZM15 6h1v1h-1ZM16 6h1v1h-1ZM13 7h1v1h-1ZM14 7h1v1h-1ZM16 7h1v1h-1ZM17 7h1v1h-1ZM14 8h1v1h-1ZM16 8h1v1h-1ZM15 9h1v1h-1ZM17 9h1v1h-1ZM17 10h1v1h-1ZM13 11h1v1h-1ZM15 11h1v1h-1ZM17 11h1v1h-1ZM13 12h1v1h-1ZM14 12h1v1h-1ZM16 12h1v1h-1ZM17 12h1v1h-1ZM5 13h1v1h-1ZM6 13h1v1h-1ZM7 13h1v1h-1ZM9 13h1v1h-1ZM10 13h1v1h-1ZM11 13h1v1h-1ZM12 13h1v1h-1ZM13 13h1v1h-1ZM14 13h1v1h-1ZM15 13h1v1h-1ZM16 13h1v1h-1ZM18 13h1v1h-1ZM19 13h1v1h-1ZM23 13h1v1h-1ZM6 14h1v1h-1ZM10 14h1v1h-1ZM12 14h1v1h-1ZM15 14h1v1h-1ZM19 14h1v1h-1ZM23 14h1v1h-1ZM5 15h1v1h-1ZM9 15h1v1h-1ZM10 15h1v1h-1ZM11 15h1v1h-1ZM12 15h1v1h-1ZM14 15h1v1h-1ZM17 15h1v1h-1ZM21 15h1v1h-1ZM23 15h1v1h-1ZM5 16h1v1h-1ZM7 16h1v1h-1ZM9 16h1v1h-1ZM10 16h1v1h-1ZM13 16h1v1h-1ZM15 16h1v1h-1ZM19 16h1v1h-1ZM22 16h1v1h-1ZM8 17h1v1h-1ZM11 17h1v1h-1ZM12 17h1v1h-1ZM14 17h1v1h-1ZM15 17h1v1h-1ZM17 17h1v1h-1ZM19 17h1v1h-1ZM21 17h1v1h-1ZM22 17h1v1h-1ZM23 17h1v1h-1ZM24 17h1v1h-1ZM25 17h1v1h-1ZM13 18h1v1h-1ZM15 18h1v1h-1ZM16 18h1v1h-1ZM18 18h1v1h-1ZM20 18h1v1h-1ZM24 18h1v1h-1ZM13 19h1v1h-1ZM14 19h1v1h-1ZM15 19h1v1h-1ZM16 19h1v1h-1ZM18 19h1v1h-1ZM19 19h1v1h-1ZM20 19h1v1h-1ZM23 19h1v1h-1ZM24 19h1v1h-1ZM25 19h1v1h-1ZM13 20h1v1h-1ZM15 20h1v1h-1ZM16 20h1v1h-1ZM17 20h1v1h-1ZM18 20h1v1h-1ZM20 20h1v1h-1ZM21 20h1v1h-1ZM22 20h1v1h-1ZM23 20h1v1h-1ZM25 20h1v1h-1ZM13 21h1v1h-1ZM15 21h1v1h-1ZM16 21h1v1h-1ZM18 21h1v1h-1ZM19 21h1v1h-1ZM20 21h1v1h-1ZM25 21h1v1h-1ZM15 22h1v1h-1ZM19 22h1v1h-1ZM20 22h1v1h-1ZM22 22h1v1h-1ZM24 22h1v1h-1ZM13 23h1v1h-1ZM14 23h1v1h-1ZM17 23h1v1h-1ZM21 23h1v1h-1ZM22 23h1v1h-1ZM25 23h1v1h-1ZM13 24h1v1h-1ZM14 24h1v1h-1ZM19 24h1v1h-1ZM20 24h1v1h-1ZM24 24h1v1h-1ZM25 24h1v1h-1ZM13 25h1v1h-1ZM14 25h1v1h-1ZM15 25h1v1h-1ZM17 25h1v1h-1ZM19 25h1v1h-1ZM21 25h1v1h-1ZM23 25h1v1h-1ZM25 25h1v1h-1Z" fill="currentColor" class="ColorScheme-Text"/>
+  </g>
+</svg>
