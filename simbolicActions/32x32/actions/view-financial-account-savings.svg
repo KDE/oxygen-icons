@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg4">
+  <defs id="defs1">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style>
+  </defs>
+  <path d="m 18.5,26.5 h -13 c -1.1045695,0 -2,-0.895431 -2,-2 v -15 c 0,-1.1045695 0.8954305,-2 2,-2 h 3 m 13.859216,0 H 26.5 c 1.104569,0 2,0.8954305 2,2 v 15 a 2,2 0 0 1 -2,2 h -8" id="path1" style="fill:none;stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-Text" stroke="currentColor"/>
+  <path d="M 9,16.5 H 22" opacity="0.6" id="path2" style="fill:none;stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-Text" stroke="currentColor"/>
+  <path d="M 12,15.070447 C 8.8013523,11.935145 11.021573,6.5 15.5,6.5 c 4.478427,0 6.698648,5.435145 3.5,8.570447" fill="currentColor" fill-opacity="0.08" id="path3" style="stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-Text" stroke="currentColor"/>
+  <circle cx="15.500001" cy="11.5" r="2.7895501" opacity="0.6" id="circle3" style="fill:none;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" class="ColorScheme-Text" stroke="currentColor"/>
+  <path id="rect4" style="opacity:0.494493;fill-opacity:1;fill-rule:evenodd;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:fill markers stroke" d="m 14,11 h 1 v 2 h 1 v -3 h -1 z" class="ColorScheme-Text" fill="currentColor"/>
+  <path d="M 10.635334,6.6994437 C 11.329137,4.9055541 13.022577,3.5 15.3,3.5 c 2.18145,0 3.8271,1.2895874 4.571659,2.9748001" fill="currentColor" fill-opacity="0.08" id="path5" style="opacity:0.50197;fill:none;stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-Text" stroke="currentColor"/>
+</svg>
