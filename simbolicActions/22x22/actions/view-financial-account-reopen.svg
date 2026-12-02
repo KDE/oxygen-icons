@@ -1,10 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
-  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style><linearGradient id="return-fade" x1="0" x2="0" y1="11.5" y2="9.5" gradientUnits="userSpaceOnUse"><stop class="ColorScheme-Highlight" offset="0" stop-color="currentColor"/><stop class="ColorScheme-Highlight" offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
-  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6.5 8.5v-5a1 1 0 0 1 1-1h9a2 2 0 0 1 2 2v7" stroke="currentColor" class="ColorScheme-Text"/>
-    <path opacity=".6" d="M8.5 5.5h7m-7 2h4" stroke="currentColor" class="ColorScheme-Text"/>
-    <path d="M12.5 18q-.2.5-1 .5h-8a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h10q1 0 1.5.8M2.5 13.5h10m-8 3h2" stroke="currentColor" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" version="1.1" id="svg5">
+  <defs id="defs2">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
+    <linearGradient id="return-fade" x1="0" x2="0" y1="11.5" y2="9.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(2,2)">
+      <stop class="ColorScheme-Highlight" offset="0" stop-color="currentColor" id="stop1"/>
+      <stop class="ColorScheme-Highlight" offset="1" stop-color="currentColor" stop-opacity="0" id="stop2"/>
+    </linearGradient>
+  </defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g4">
+    <path d="m 6.5,8.5 v -6 c 0,-0.5522847 0.4477153,-1 1,-1 h 11 c 1.104569,0 2,0.8954305 2,2 v 10" stroke="currentColor" class="ColorScheme-Text" id="path2"/>
+    <path opacity="0.6" d="m 8.5,4.5 h 7 m -7,3 h 4" stroke="currentColor" class="ColorScheme-Text" id="path3"/>
+    <path d="m 14.5,20 c -0.133333,0.333333 -0.466667,0.5 -1,0.5 h -11 c -0.5522847,0 -1,-0.447715 -1,-1 v -8 c 0,-0.552285 0.4477153,-1 1,-1 h 11 c 0.666667,0 1.166667,0.266667 1.5,0.8 M 1.5,13.5 h 11 m -9,5 h 3" stroke="currentColor" class="ColorScheme-Text" id="path4"/>
   </g>
-  <path class="ColorScheme-Highlight" fill="none" stroke="url(#return-fade)" stroke-linecap="round" stroke-linejoin="round" d="M15.5 13.5h3v-4m-1.5 2.5a3.7 3.7 0 1 0 1.5 5"/>
+  <path class="ColorScheme-Highlight" fill="none" stroke="url(#return-fade)" stroke-linecap="round" stroke-linejoin="round" d="m 17.5,15.5 h 3 v -4 M 19,14 a 3.7,3.7 0 1 0 1.5,5" id="path5" style="stroke:url(#return-fade)"/>
 </svg>
