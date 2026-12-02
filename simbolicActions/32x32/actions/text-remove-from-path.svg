@@ -16,7 +16,7 @@
       <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1" d="m 13.5,19.5 v -3" id="path4"/>
     </g>
     <g transform="translate(2.5 -10)" id="g5">
-      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1" d="m 23.5,25.25 v 0.3125 c 0,0.517767 -0.419733,0.9375 -0.9375,0.9375 h -1.5 C 20.199555,26.5 19.5,25.800445 19.5,24.9375 v -2.875 C 19.5,21.199555 20.199555,20.5 21.0625,20.5 h 1.5 c 0.517767,0 0.9375,0.419733 0.9375,0.9375 V 21.75" id="path5"/>
+      <path class="ColorScheme-Text" stroke="currentColor" stroke-width="1" d="m 24,25.25 v 0.3125 C 24,26.080267 23.580267,26.5 23.0625,26.5 h -1.5 C 20.699555,26.5 20,25.800445 20,24.9375 v -2.875 C 20,21.199555 20.699555,20.5 21.5625,20.5 h 1.5 C 23.580267,20.5 24,20.919733 24,21.4375 V 21.75" id="path5"/>
     </g>
     <path class="ColorScheme-Text" stroke="currentColor" d="M2.5 26.5q13.5-11 27 0" opacity=".35" id="path6"/>
     <path class="ColorScheme-Highlight" stroke="currentColor" d="m 29.5,24.5 v -3 m -2,0 2,-2 2,2" id="path7"/>
