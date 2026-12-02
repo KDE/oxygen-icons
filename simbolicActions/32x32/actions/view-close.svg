@@ -1,17 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg5">
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg5">
   <defs id="defs1">
-    <linearGradient id="linearGradient8">
-      <stop style="stop-color:#720000;stop-opacity:1" offset="0" id="stop8"/>
-      <stop style="stop-color:#720000;stop-opacity:0" offset="1" id="stop9"/>
-    </linearGradient>
-    <linearGradient id="linearGradient6">
-      <stop style="stop-color:#720000;stop-opacity:1" offset="0" id="stop6"/>
-      <stop style="stop-color:#720000;stop-opacity:0" offset="1" id="stop7"/>
-    </linearGradient>
     <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-NegativeText{color:#720000}</style>
-    <linearGradient xlink:href="#linearGradient6" id="linearGradient7" x1="4.0749097" y1="23.616125" x2="-1.7395402" y2="17.801676" gradientUnits="userSpaceOnUse"/>
-    <linearGradient xlink:href="#linearGradient8" id="linearGradient9" x1="-5.4013238" y1="32.988411" x2="-0.96350074" y2="37.426235" gradientUnits="userSpaceOnUse"/>
+    <linearGradient id="linearGradient7" x1="4.0749097" y1="23.616125" x2="-1.7395402" y2="17.801676" gradientUnits="userSpaceOnUse">
+      <stop class="ColorScheme-NegativeText" offset="0" stop-color="currentColor"/>
+      <stop class="ColorScheme-NegativeText" offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linearGradient9" x1="-5.4013238" y1="32.988411" x2="-0.96350074" y2="37.426235" gradientUnits="userSpaceOnUse">
+      <stop class="ColorScheme-NegativeText" offset="0" stop-color="currentColor"/>
+      <stop class="ColorScheme-NegativeText" offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g2">
     <path d="M 16,10.5 H 3.5 v -2 c 0,-1.6568542 1.3431458,-3 3,-3 h 19 c 1.656854,0 3,1.3431458 3,3 v 2 h -6.841107" fill="currentColor" fill-opacity="0.1" id="path1" class="ColorScheme-Text" stroke="currentColor"/>
@@ -21,9 +19,9 @@
     <g transform="matrix(-1,0,0,1,35,10.97)" id="g4" style="stroke-width:0.855444">
       <g transform="translate(9.0221,-10.024)" id="g3" style="stroke-width:0.855444"/>
     </g>
-    <path id="circle4" style="color:#720000;opacity:1;fill:none;stroke:url(#linearGradient9);stroke-width:0.855443;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0.5;paint-order:markers fill stroke" class="ColorScheme-NegativeText" transform="rotate(-45)" d="M 0.18051938,39.09004 C -0.64053697,38.268911 -5.671432,33.237772 -5.6937906,33.214782 c -1.9100216,-1.964006 -2.4719535,-4.879501 -1.4211962,-7.416254 1.0630575,-2.566448 3.567431,-4.239817 6.34533461,-4.239817"/>
+    <path id="circle4" style="opacity:1;fill:none;stroke:url(#linearGradient9);stroke-width:0.855443;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0.5;paint-order:markers fill stroke" class="ColorScheme-NegativeText" transform="rotate(-45)" d="M 0.18051938,39.09004 C -0.64053697,38.268911 -5.671432,33.237772 -5.6937906,33.214782 c -1.9100216,-1.964006 -2.4719535,-4.879501 -1.4211962,-7.416254 1.0630575,-2.566448 3.567431,-4.239817 6.34533461,-4.239817"/>
     <path d="m 22.667,17.508 -6.2202,6.2202" style="fill:none;stroke-width:0.772154;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5;paint-order:markers fill stroke" stroke="currentColor" class="ColorScheme-NegativeText" id="path4"/>
     <path d="M 22.565,23.628 16.5468,17.6098" style="fill:none;stroke-width:0.772154;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5;paint-order:markers fill stroke" stroke="currentColor" class="ColorScheme-NegativeText" id="path5"/>
-    <path id="path6" style="color:#720000;opacity:1;fill:none;stroke:url(#linearGradient7);stroke-width:0.855443;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5;paint-order:markers fill stroke" class="ColorScheme-NegativeText" transform="rotate(-45)" d="m -1.5566708,17.985473 c 0.029033,0.02822 5.6031275,5.602008 5.6315804,5.630653 1.9361169,1.949214 2.555523,4.841173 1.519244,7.394005 -1.0515081,2.590348 -3.5681712,4.284861 -6.36380579,4.284861"/>
+    <path id="path6" style="opacity:1;fill:none;stroke:url(#linearGradient7);stroke-width:0.855443;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5;paint-order:markers fill stroke" class="ColorScheme-NegativeText" transform="rotate(-45)" d="m -1.5566708,17.985473 c 0.029033,0.02822 5.6031275,5.602008 5.6315804,5.630653 1.9361169,1.949214 2.555523,4.841173 1.519244,7.394005 -1.0515081,2.590348 -3.5681712,4.284861 -6.36380579,4.284861"/>
   </g>
 </svg>
