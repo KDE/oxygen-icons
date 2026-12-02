@@ -2,12 +2,12 @@
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg5">
   <defs id="defs1">
     <linearGradient id="linearGradient8">
-      <stop class="ColorScheme-NegativeText" stop-color="currentColor" stop-opacity="1" offset="0" id="stop8"/>
-      <stop class="ColorScheme-NegativeText" stop-color="currentColor" stop-opacity="0" offset="1" id="stop9"/>
+      <stop style="stop-color:#720000;stop-opacity:1" offset="0" id="stop8"/>
+      <stop style="stop-color:#720000;stop-opacity:0" offset="1" id="stop9"/>
     </linearGradient>
     <linearGradient id="linearGradient6">
-      <stop class="ColorScheme-NegativeText" stop-color="currentColor" stop-opacity="1" offset="0" id="stop6"/>
-      <stop class="ColorScheme-NegativeText" stop-color="currentColor" stop-opacity="0" offset="1" id="stop7"/>
+      <stop style="stop-color:#720000;stop-opacity:1" offset="0" id="stop6"/>
+      <stop style="stop-color:#720000;stop-opacity:0" offset="1" id="stop7"/>
     </linearGradient>
     <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-NegativeText{color:#720000}</style>
     <linearGradient xlink:href="#linearGradient6" id="linearGradient7" x1="4.0749097" y1="23.616125" x2="-1.7395402" y2="17.801676" gradientUnits="userSpaceOnUse"/>
