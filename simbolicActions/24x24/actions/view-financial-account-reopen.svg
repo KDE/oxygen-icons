@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style><linearGradient id="return-fade" x1="0" x2="0" y1="11.5" y2="9.5" gradientUnits="userSpaceOnUse"><stop class="ColorScheme-Highlight" offset="0" stop-color="currentColor"/><stop class="ColorScheme-Highlight" offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+  <g transform="translate(1,1)"><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.5 8.5v-5a1 1 0 0 1 1-1h9a2 2 0 0 1 2 2v7" stroke="currentColor" class="ColorScheme-Text"/>
+    <path opacity=".6" d="M8.5 5.5h7m-7 2h4" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M12.5 18q-.2.5-1 .5h-8a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h10q1 0 1.5.8M2.5 13.5h10m-8 3h2" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+  <path class="ColorScheme-Highlight" fill="none" stroke="url(#return-fade)" stroke-linecap="round" stroke-linejoin="round" d="M15.5 13.5h3v-4m-1.5 2.5a3.7 3.7 0 1 0 1.5 5"/>
+</g></svg>
