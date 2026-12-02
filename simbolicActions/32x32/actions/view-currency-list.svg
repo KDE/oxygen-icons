@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style></defs>
+  <g transform="translate(-6 0)"><path id="currency-symbol" d="m 20.5,11.5 c -1.5,-2 -5.3,-2 -7,0.5 -0.5,0.7 -1,1.5 -2,1.5 h -1 m 7,0 h -3.3 c -0.938884,0 -1.7,0.761116 -1.7,1.7 v 1.6 c 0,0.938884 0.761116,1.7 1.7,1.7 h 3.3 m -7,0 h 1 c 0.9,0 1.4,0.7 1.8,1.2 1.6,2.2 5,2.9 7.2,0.8" fill="none" stroke="currentColor" class="ColorScheme-Text" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" opacity=".6" d="M19.5 11.5h8m-8 4h8m-8 4h8"/>
+</svg>
