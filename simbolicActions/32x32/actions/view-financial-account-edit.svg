@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style></defs>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="ColorScheme-Text" id="g5">
+    <path d="m 9.5,14.5 v -9 c 0,-0.5522847 0.4477153,-1 1,-1 H 24 c 1.932997,0 3.5,1.5670034 3.5,3.5 v 6.5" id="path1" stroke="currentColor" class="ColorScheme-Text"/>
+    <path opacity=".6" d="M13.5 8.5h6m-6 3h4" id="path2" stroke="currentColor" class="ColorScheme-Text"/>
+    <path class="ColorScheme-Highlight" d="M22.5 8.5h2m-2 3h2" id="path3" stroke="currentColor"/>
+    <path d="m 13.5,27.5 q-.2 1 -1.5 1 H 6.5 c -1.1045695,0 -2,-0.895431 -2,-2 v -8 c 0,-1.104569 0.8954305,-2 2,-2 H 19 c 0.8,0 1.333333,0.3 1.6,0.9" id="path4" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M 4.5,19.5 H 17.5 M 11.5,24.5 h 3" id="path5" stroke="currentColor" class="ColorScheme-Text"/>
+    <rect x="7.5" y="22.5" width="2" height="2" rx=".5" fill="currentColor" fill-opacity=".1" id="rect5" class="ColorScheme-Text" stroke="currentColor"/>
+  </g>
+  <g transform="translate(4.65 4.5) scale(.85)" stroke-width="1.176470588"><g transform="translate(2 .89854)"><g class="ColorScheme-Text" transform="translate(7.9968 9.4707)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" style="paint-order:stroke fill markers"><path d="m4 16-1.0585 2.1171a.70172.70172 45 00.94146.94146l2.1171-1.0585-1.1452-1.1452" stroke="currentColor" class="ColorScheme-Text"/><path d="m7 17-2-2 11.433-11.433a.8013.8013-180 011.1332 0l.86679.86679a.8013.8013 90 010 1.1332z" stroke="currentColor" class="ColorScheme-Text"/><path d="m16 4-.13933-.13933a1.2172 1.2172 0 00-1.7213 0l-4.1393 4.1393" stroke="currentColor" class="ColorScheme-Text"/><path d="m17.7 3.3.73455-.73455a.40209.40209-180 01.56864-1e-7l.41249.41249a.40209.40209 90 010 .56864l-.71568.71568" stroke="currentColor" class="ColorScheme-Text"/></g></g></g>
+</svg>
