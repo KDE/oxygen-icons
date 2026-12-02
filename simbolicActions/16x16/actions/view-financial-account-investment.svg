@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style></defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 4v-1.5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v5" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M2.5 4.5h9a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1Z" stroke="currentColor" class="ColorScheme-Text"/>
+    <ellipse cx="6.5" cy="8" rx="1.5" ry="1.5" fill="currentColor" fill-opacity=".08" class="ColorScheme-Text" stroke="currentColor"/>
+  </g>
+</svg>
