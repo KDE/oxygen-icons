@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-NegativeText{color:#720000}</style></defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.5 18.5h-9a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1h2m9 0h4a1 1 0 0 1 1 1v6" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M7.5 9a3.5 3.5 0 1 1 5 0" fill="currentColor" fill-opacity=".08" class="ColorScheme-Text" stroke="currentColor"/>
+    <path d="M10 5.5v2" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M6.5 10.5h8" opacity=".6" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+  <g class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round">
+    <circle cx="17" cy="17" r="3.5" stroke="currentColor" class="ColorScheme-NegativeText"/>
+    <path d="m15 15 4 4" stroke="currentColor" class="ColorScheme-NegativeText"/>
+  </g>
+</svg>
