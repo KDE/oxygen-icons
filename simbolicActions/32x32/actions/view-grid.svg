@@ -1,2 +1,32 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><defs><style id="current-color-scheme">.ColorScheme-Text{color:#232629}</style><linearGradient id="horizontal" x1=".5" y1="0" x2="31.5" y2="0" gradientUnits="userSpaceOnUse"><stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity="0"/><stop class="ColorScheme-Text" offset=".25" stop-color="currentColor" stop-opacity=".25"/><stop class="ColorScheme-Text" offset=".75" stop-color="currentColor" stop-opacity=".25"/><stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient><linearGradient id="vertical" x1="0" y1=".5" x2="0" y2="31.5" gradientUnits="userSpaceOnUse"><stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity="0"/><stop class="ColorScheme-Text" offset=".25" stop-color="currentColor" stop-opacity=".25"/><stop class="ColorScheme-Text" offset=".75" stop-color="currentColor" stop-opacity=".25"/><stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs><path d="M.5 8.5h31M.5 16.5h31M.5 24.5h31" fill="none" stroke="url(#horizontal)" stroke-linecap="round"/><path d="M8.5 .5v31M16.5 .5v31M24.5 .5v31" fill="none" stroke="url(#vertical)" stroke-linecap="round"/><g class="ColorScheme-Text" fill="currentColor"><circle cx="8.5" cy="8.5" r=".75" opacity=".89" fill="currentColor" class="ColorScheme-Text"/><circle cx="16.5" cy="8.5" r=".75" opacity=".89" fill="currentColor" class="ColorScheme-Text"/><circle cx="24.5" cy="8.5" r=".75" opacity=".69" fill="currentColor" class="ColorScheme-Text"/><circle cx="8.5" cy="16.5" r=".75" opacity=".89" fill="currentColor" class="ColorScheme-Text"/><circle cx="16.5" cy="16.5" r=".75" fill="currentColor" class="ColorScheme-Text"/><circle cx="24.5" cy="16.5" r=".75" opacity=".69" fill="currentColor" class="ColorScheme-Text"/><circle cx="8.5" cy="24.5" r=".75" opacity=".69" fill="currentColor" class="ColorScheme-Text"/><circle cx="16.5" cy="24.5" r=".75" opacity=".69" fill="currentColor" class="ColorScheme-Text"/><circle cx="24.5" cy="24.5" r=".75" opacity=".69" fill="currentColor" class="ColorScheme-Text"/></g><rect class="ColorScheme-Text" x="3.5" y="3.5" width="25" height="25" rx="3" fill="none" stroke="currentColor" opacity=".24"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg17">
+  <defs id="defs8">
+    <style id="current-color-scheme">.ColorScheme-Text{color:#232629}</style>
+    <linearGradient id="horizontal" x1=".5" y1="0" x2="31.5" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.96774194,0,0,1,0.01612903,0)">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity="0" id="stop1"/>
+      <stop class="ColorScheme-Text" offset=".25" stop-color="currentColor" stop-opacity=".25" id="stop2"/>
+      <stop class="ColorScheme-Text" offset=".75" stop-color="currentColor" stop-opacity=".25" id="stop3"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0" id="stop4"/>
+    </linearGradient>
+    <linearGradient id="vertical" x1="0" y1=".5" x2="0" y2="31.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(-1)">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity="0" id="stop5"/>
+      <stop class="ColorScheme-Text" offset=".25" stop-color="currentColor" stop-opacity=".25" id="stop6"/>
+      <stop class="ColorScheme-Text" offset=".75" stop-color="currentColor" stop-opacity=".25" id="stop7"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0" id="stop8"/>
+    </linearGradient>
+  </defs>
+  <path d="m 0.5,8.5 h 30 m -30,8 h 30 m -30,8 h 30" fill="none" stroke="url(#horizontal)" stroke-linecap="round" id="path8" style="stroke:url(#horizontal);stroke-width:1"/>
+  <path d="m 7.5,0.5 v 31 m 8,-31 v 31 m 8,-31 v 31" fill="none" stroke="url(#vertical)" stroke-linecap="round" id="path9" style="stroke:url(#vertical)"/>
+  <g class="ColorScheme-Text" fill="currentColor" id="g17" transform="translate(-1)">
+    <circle cx="8.5" cy="8.5" r="0.75" opacity="0.89" fill="currentColor" class="ColorScheme-Text" id="circle9"/>
+    <circle cx="16.5" cy="8.5" r="0.75" opacity="0.89" fill="currentColor" class="ColorScheme-Text" id="circle10"/>
+    <circle cx="24.5" cy="8.5" r="0.75" opacity="0.69" fill="currentColor" class="ColorScheme-Text" id="circle11"/>
+    <circle cx="8.5" cy="16.5" r="0.75" opacity="0.89" fill="currentColor" class="ColorScheme-Text" id="circle12"/>
+    <circle cx="16.5" cy="16.5" r="0.75" fill="currentColor" class="ColorScheme-Text" id="circle13"/>
+    <circle cx="24.5" cy="16.5" r="0.75" opacity="0.69" fill="currentColor" class="ColorScheme-Text" id="circle14"/>
+    <circle cx="8.5" cy="24.5" r="0.75" opacity="0.69" fill="currentColor" class="ColorScheme-Text" id="circle15"/>
+    <circle cx="16.5" cy="24.5" r="0.75" opacity="0.69" fill="currentColor" class="ColorScheme-Text" id="circle16"/>
+    <circle cx="24.5" cy="24.5" r="0.75" opacity="0.69" fill="currentColor" class="ColorScheme-Text" id="circle17"/>
+  </g>
+  <path id="rect17" class="ColorScheme-Text" style="opacity:0.24;fill:none" d="m 5.5,3.5 h 20 c 1.662,0 3,1.338 3,3 v 20 c 0,1.662 -1.338,3 -3,3 h -20 c -1.662,0 -3,-1.338 -3,-3 v -20 c 0,-1.662 1.338,-3 3,-3 z" stroke="currentColor"/>
+</svg>
