@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style></defs>
+  <g transform="translate(1,1)"><g class="ColorScheme-Text" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="currentColor" fill-opacity=".1">
+      <path d="M2.5 1.5h5a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1z" stroke="currentColor" class="ColorScheme-Text" fill="currentColor"/><path d="M2.5 1.5h5a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1z" transform="translate(11 0)" stroke="currentColor" class="ColorScheme-Text" fill="currentColor"/>
+      <path d="M2.5 1.5h5a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1z" transform="translate(0 11)" stroke="currentColor" class="ColorScheme-Text" fill="currentColor"/><path d="M2.5 1.5h5a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1z" transform="translate(11 11)" stroke="currentColor" class="ColorScheme-Text" fill="currentColor"/>
+    </g>
+    <g fill="none" opacity=".4">
+      <path d="M3.5 4.5h4m-4 2h2" stroke="currentColor" class="ColorScheme-Text"/><path d="M3.5 4.5h4m-4 2h2" transform="translate(11 0)" stroke="currentColor" class="ColorScheme-Text"/>
+      <path d="M3.5 4.5h4m-4 2h2" transform="translate(0 11)" stroke="currentColor" class="ColorScheme-Text"/><path d="M3.5 4.5h4m-4 2h2" transform="translate(11 11)" stroke="currentColor" class="ColorScheme-Text"/>
+    </g>
+  </g>
+</g></svg>
