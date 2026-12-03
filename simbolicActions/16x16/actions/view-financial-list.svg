@@ -4,7 +4,7 @@
     <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}.ColorScheme-NegativeText{color:#720000}</style>
   </defs>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="g4">
-    <path class="ColorScheme-Text" stroke="currentColor" d="m 14.5,14.5 c 0,0.552285 -0.447715,1 -1,1 h -11 c -0.5522847,0 -1,-0.447715 -1,-1 v -2 c 0,-0.552285 0.4477153,-1 1,-1 h 11 c 0.552285,0 1,-0.447715 1,-1 v -5 c 0,-0.5522847 -0.447715,-1 -1,-1 h -11 c -0.5522847,0 -1,-0.4477153 -1,-1 v -2 c 0,-0.55228475 0.4477153,-1 1,-1 h 11 c 0.552285,0 1,0.44771525 1,1 m -13,5 v 3" id="path1"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="m 14.5,13.351563 c 0,0.02128 -6.65e-4,1.190837 -0.002,1.211787 C 14.465344,15.086121 14.031005,15.5 13.5,15.5 h -11 c -0.5522847,0 -1,-0.447715 -1,-1 v -2 c 0,-0.552285 0.4477153,-1 1,-1 h 11 c 0.552285,0 1,-0.447715 1,-1 v -5 c 0,-0.5522847 -0.447715,-1 -1,-1 h -11 c -0.5522847,0 -1,-0.4477153 -1,-1 v -2 c 0,-0.55228475 0.4477153,-1 1,-1 h 11 c 0.520449,0 0.948037,0.3975873 0.995603,0.9056015 0.0029,0.031075 0.0044,1.2736078 0.0044,1.3054434 M 1.5,6.5 v 3" id="path1"/>
     <path class="ColorScheme-Text" stroke="currentColor" opacity=".6" d="M7.5 4.5v7m4-7v7M3.5 6.5h2m-2 3h1M3.5 13.5h2" id="path2"/>
     <path class="ColorScheme-NegativeText" stroke="currentColor" d="M9.5 6.5h.01" id="path3"/>
     <path class="ColorScheme-Highlight" stroke="currentColor" d="m 13.5,9.5 h 0.01 M 3.5,2.5 h 3" id="path4"/>
