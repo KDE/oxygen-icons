@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}.ColorScheme-NegativeText{color:#720000}</style>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="ColorScheme-Text" stroke="currentColor" d="m 3.5,9.5 v -2 c 0,-1.6568542 1.3431458,-3 3,-3 h 19 c 1.656854,0 3,1.3431458 3,3 v 6.9 m -10,14.1 h -13 c -1.1045695,0 -2,-0.895431 -2,-2 v -13 c 0,-1.104569 0.8954305,-2 2,-2 H 22.680282 C 24.237569,11.5 25.5,12.762431 25.5,14.319718"/>
+    <path class="ColorScheme-Highlight" stroke="currentColor" d="M6.5 7.5h5m2 0h3"/>
+    <path class="ColorScheme-Text" stroke="currentColor" opacity=".6" d="M6.5 15.5h7m-7 4h6m-6 4h5"/>
+    <path class="ColorScheme-NegativeText" stroke="currentColor" d="m 16.5,26.5 v -8 c 0,-1.108 0.892,-2 2,-2 h 9 c 1.108,0 2,0.892 2,2 v 8 c 0,1.108 -0.892,2 -2,2 h -9"/>
+    <path class="ColorScheme-NegativeText" stroke="currentColor" d="M19.5 19.5h7"/>
+    <path class="ColorScheme-NegativeText" stroke="currentColor" opacity=".6" d="M19.5 22.5h7m-7 3h4"/>
+  </g>
+</svg>
