@@ -1,10 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}.ColorScheme-NegativeText{color:#720000}</style></defs>
-  <g transform="translate(1,1)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path class="ColorScheme-Text" stroke="currentColor" d="M20.5 18.5V20a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 20v-2A1.5 1.5 0 0 1 3 16.5h16a1.5 1.5 0 0 0 1.5-1.5V7A1.5 1.5 0 0 0 19 5.5H3A1.5 1.5 0 0 1 1.5 4V2A1.5 1.5 0 0 1 3 .5h16A1.5 1.5 0 0 1 20.5 2v1.5M1.5 7.5v7"/>
-    <path class="ColorScheme-Text" stroke="currentColor" opacity=".6" d="M10.5 5.5v11m5-11v11M4.5 8.5h3m-3 3h2m-2 3h3m-3 5h4"/>
-    <path class="ColorScheme-NegativeText" stroke="currentColor" d="M12.5 8.5h1m-1 6h1"/>
-    <path class="ColorScheme-Highlight" stroke="currentColor" d="M17.5 11.5h1M4.5 3.5h4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" version="1.1" id="svg4">
+  <defs id="defs1">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}.ColorScheme-NegativeText{color:#720000}</style>
+  </defs>
+  <g transform="translate(1,1)"><g fill="none" stroke-linecap="round" stroke-linejoin="round" id="g4">
+    <path class="ColorScheme-Text" stroke="currentColor" d="M 19.5,18.5 V 19 c 0,0.828427 -0.671573,1.5 -1.5,1.5 H 4 C 3.1715729,20.5 2.5,19.828427 2.5,19 v -1 c 0,-0.828427 0.6715729,-1.5 1.5,-1.5 h 14 c 0.828427,0 1.5,-0.671573 1.5,-1.5 V 7 C 19.5,6.1715729 18.828427,5.5 18,5.5 H 4 C 3.1715729,5.5 2.5,4.8284271 2.5,4 V 3 C 2.5,2.1715729 3.1715729,1.5 4,1.5 h 14 c 0.828427,0 1.5,0.6715729 1.5,1.5 v 0.5 m -17,4 v 7" id="path1"/>
+    <path class="ColorScheme-Text" stroke="currentColor" opacity="0.6" d="m 10.5,5.5 v 11 m 5,-11 v 11 m -11,-8 h 3 m -3,3 h 2 m -2,3 h 3 m -3,4 h 4" id="path2"/>
+    <path class="ColorScheme-NegativeText" stroke="currentColor" d="M12.5 8.5h1m-1 6h1" id="path3"/>
+    <path class="ColorScheme-Highlight" stroke="currentColor" d="M 17.2,11.5 H 18 M 4.5,3.5 h 4" id="path4"/>
   </g>
 </g></svg>
