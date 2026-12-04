@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg3">
+  
+  <defs id="defs1">
+    
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-NeutralText{color:#f67400}</style>
+  </defs><g transform="translate(32 0) scale(-1 1)">
+  <g transform="translate(0 1) scale(.75)" id="g1"/>
+  <path transform="translate(-5.625 -6.875) scale(1.25)" d="m 21.78,16.93 a 0.83,0.83 0 0 1 1.44,0 l 5,9.1 a 1,1 0 0 1 -0.88,1.47 h -9.68 a 1,1 0 0 1 -0.88,-1.47 z" class="ColorScheme-NeutralText" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width=".8" stroke-linecap="round" stroke-linejoin="round" id="path1"/>
+  <path transform="translate(-5.625 -6.875) scale(1.25)" d="m 22.5,20.5 v 3 m 0,2 h 0.01" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-width=".8" stroke-linecap="round" id="path2"/>
+  <path class="ColorScheme-Text" d="M 14.35,6.3725 C 15.28,5.66 16.5,6.2375 16.5,7.355 V 9.7654881 C 16.5,10.171148 16.828852,10.5 17.234512,10.5 h 2.289392 C 20.062987,10.5 20.5,10.937013 20.5,11.476096 v 3.047808 C 20.5,15.062987 20.062987,15.5 19.523904,15.5 H 17.234512 C 16.828852,15.5 16.5,15.828852 16.5,16.234512 V 18.645 c 0,1.1175 -1.22,1.695 -2.15,0.9825 L 7.3419303,13.765971 a 0.99857421,0.99857421 90 0 1 0,-1.531942 z" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="stroke-linecap:round;stroke-linejoin:round" transform="matrix(-1,0,0,1,25,0)" id="path3"/>
+</g></svg>
