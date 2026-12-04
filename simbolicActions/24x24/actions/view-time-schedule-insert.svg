@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style></defs>
+  <g transform="translate(1,1)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="ColorScheme-Text" stroke="currentColor" d="M1.5 5.5v-2a2 2 0 0 1 2-2h15a2 2 0 0 1 2 2v7M1.5 7.5v10a2 2 0 0 0 2 2h7M1.5 7.5h17M5.5 .5v3m10-3v3"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M4.5 10.5h5m-5-1v2m5-2v2m-2 4h2m-2-1v2"/>
+    <path class="ColorScheme-Highlight" fill="currentColor" fill-opacity=".26" d="M16 11.5h1q.5 0 .5.5v3q0 .5.5.5h3q.5 0 .5.5v1q0 .5-.5.5h-3q-.5 0-.5.5v3q0 .5-.5.5h-1q-.5 0-.5-.5v-3q0-.5-.5-.5h-3q-.5 0-.5-.5v-1q0-.5.5-.5h3q.5 0 .5-.5v-3q0-.5.5-.5z"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M16 11.5h1q.5 0 .5.5v3q0 .5.5.5h3q.5 0 .5.5v1q0 .5-.5.5h-3q-.5 0-.5.5v3q0 .5-.5.5h-1q-.5 0-.5-.5v-3q0-.5-.5-.5h-3q-.5 0-.5-.5v-1q0-.5.5-.5h3q.5 0 .5-.5v-3q0-.5.5-.5z"/>
+  </g>
+</g></svg>
