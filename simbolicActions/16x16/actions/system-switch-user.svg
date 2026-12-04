@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1" id="svg2">
+  <defs id="defs1">
     <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
   </defs>
-  <rect class="ColorScheme-Text" x="1.5" y="1.5" width="13" height="13" rx="2" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M6.5 9.5h2a1 1 0 0 0 1-1q0-.65.45-.2l2.2 2.2-2.2 2.2q-.45.45-.45-.2v-1h-2q-.9 0-1.55-.65L4 9.5" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="ColorScheme-Text" d="M6.5 9.5h1.8q1.1 0 1.2-1 .05-.65.45-.2l2.2 2.2-2.2 2.2q-.45.45-.45-.2v-1h-2q-.9 0-1.55-.65L4 9.5" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180 8 8)"/>
+  <path id="rect1" class="ColorScheme-Text" style="fill:none" d="m 2.5,1.5 h 10 c 1.108,0 2,0.892 2,2 v 10 c 0,1.108 -0.892,2 -2,2 h -10 c -1.108,0 -2,-0.892 -2,-2 v -10 c 0,-1.108 0.892,-2 2,-2 z" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="m 6.5,10.5 h 2 c 0.5522847,0 1,-0.447715 1,-1 C 9.5,9.0666667 9.65,9 9.95,9.3 l 2.2,2.2 -2.2,2.2 C 9.65,14 9.5,13.933333 9.5,13.5 v -1 H 6.7 C 6.1,12.5 5.5833333,12.283333 5.15,11.85 L 4,10.5" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" id="path1"/>
+  <path class="ColorScheme-Text" d="m 7.5,8.5 h 1.8 c 0.733333,0 1.133333,-0.3333333 1.2,-1 0.03333,-0.4333333 0.183333,-0.5 0.45,-0.2 l 2.2,2.2 -2.2,2.2 C 10.65,12 10.5,11.933333 10.5,11.5 v -1 H 8 C 7.4,10.5 6.8833333,10.283333 6.45,9.85 L 5,8.5" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180,8,8)" id="path2"/>
 </svg>
