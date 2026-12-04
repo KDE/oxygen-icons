@@ -1,9 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-NegativeText{color:#720000}</style></defs>
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-NegativeText{color:#720000}</style>
+    <linearGradient id="upper" gradientUnits="userSpaceOnUse" x1="7" y1="0" x2="10" y2="0">
+      <stop class="ColorScheme-NegativeText" stop-color="currentColor" stop-opacity="0"/>
+      <stop class="ColorScheme-NegativeText" offset="1" stop-color="currentColor"/>
+    </linearGradient>
+    <linearGradient id="lower" gradientUnits="userSpaceOnUse" x1="9" y1="0" x2="6" y2="0">
+      <stop class="ColorScheme-NegativeText" stop-color="currentColor" stop-opacity="0"/>
+      <stop class="ColorScheme-NegativeText" offset="1" stop-color="currentColor"/>
+    </linearGradient>
+  </defs>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path class="ColorScheme-Text" stroke="currentColor" d="M1.5 4.5v-1a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v1h-4m-9 0h5m-5 2v6a1 1 0 0 0 1 1h3m4 0h4a1 1 0 0 0 1-1v-6"/>
-    <path class="ColorScheme-NegativeText" stroke="currentColor" opacity=".65" d="M6 13a4 4 0 0 1 2-8m2 1a4 4 0 0 1-2 7"/>
-    <path class="ColorScheme-NegativeText" stroke="currentColor" d="m6.5 8 3 3m0-3-3 3"/>
+    <path class="ColorScheme-Text" fill="currentColor" fill-opacity=".1" stroke="currentColor" d="M8 5.5H1.5v-1a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1H11"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M1.5 7.5v5a1 1 0 0 0 1 1H5m3 0h5.5a1 1 0 0 0 1-1v-5"/>
+    <path stroke-width=".75" stroke="url(#upper)" d="M6.5 5.5H8a4 4 0 0 1 2.83 6.83"/>
+    <path stroke-width=".75" stroke="url(#lower)" d="M9.5 13.5H8a4 4 0 0 1-2.83-6.83"/>
+    <path class="ColorScheme-NegativeText" stroke="currentColor" d="M6.5 7.5l3 3m0-3-3 3"/>
   </g>
 </svg>
