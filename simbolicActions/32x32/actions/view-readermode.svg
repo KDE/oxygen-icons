@@ -1,9 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
-  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style></defs>
-  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M16 8.5c-3.5-2.5-7.5-3-11-2a2 2 0 0 0-1.5 2v14a2 2 0 0 0 2.5 2c3.5-.8 7-.2 10 2 3-2.2 6.5-2.8 10-2a2 2 0 0 0 2.5-2v-14a2 2 0 0 0-1.5-2c-3.5-1-7.5-.5-11 2z" fill="currentColor" fill-opacity=".06" class="ColorScheme-Text" stroke="currentColor"/>
-    <path d="M16 8.5v15" stroke="currentColor" class="ColorScheme-Text"/>
-    <path d="M6.5 11.5q3-.5 6 1m-6 3q3-.5 6 1m-6 3q3-.5 5 1m8-8q3-1.5 6-1m-6 5q3-1.5 6-1m-6 5q2-1 5-1" opacity=".45" stroke="currentColor" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg3">
+  <defs id="defs1">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style>
+  </defs>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="g3">
+    <path d="M 16,8.5 C 15.403786,8.0741326 14.793062,7.7063014 14.172773,7.3940347 11.151733,5.8731802 7.9037856,5.670347 5,6.5 4.0936001,6.7335321 3.4703988,7.5644671 3.5,8.5 v 14 c -0.042549,1.33374 1.20813,2.334283 2.5,2 3.5,-0.8 7,-0.2 10,2 3,-2.2 6.5,-2.8 10,-2 1.29187,0.334283 2.542549,-0.66626 2.5,-2 V 8.5 C 28.529601,7.5644671 27.9064,6.7335321 27,6.5 24.220294,5.7057984 21.125211,5.8577311 18.215697,7.2062718" fill="currentColor" fill-opacity="0.06" class="ColorScheme-Text" stroke="currentColor" id="path1"/>
+    <path d="M 18.215697,7.2062718 17.31416,7.7326719 A 2.650752,2.650752 119.85984 0 0 16,10.021779 V 23.5" stroke="currentColor" class="ColorScheme-Text" id="path2"/>
+    <path d="M6.5 11.5q3-.5 6 1m-6 3q3-.5 6 1m-6 3q3-.5 5 1m8-8q3-1.5 6-1m-6 5q3-1.5 6-1m-6 5q2-1 5-1" opacity=".45" stroke="currentColor" class="ColorScheme-Text" id="path3"/>
   </g>
 </svg>
