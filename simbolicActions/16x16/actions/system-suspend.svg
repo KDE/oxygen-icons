@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1" id="svg1">
+  <defs id="defs1">
     <style id="current-color-scheme">.ColorScheme-Text {color:#232629}</style>
   </defs>
-  <rect class="ColorScheme-Text" x="1.5" y="1.5" width="13" height="13" rx="2" fill="none" stroke="currentColor"/>
-  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
-    <circle cx="8" cy="8.5" r="4.5" stroke="currentColor" class="ColorScheme-Text"/>
-    <path d="M3.5 8.5h9" stroke="currentColor" class="ColorScheme-Text"/>
+  <path id="rect1" class="ColorScheme-Text" style="fill:none" d="m 2.5,1.5 h 10 c 1.108,0 2,0.892 2,2 v 10 c 0,1.108 -0.892,2 -2,2 h -10 c -1.108,0 -2,-0.892 -2,-2 v -10 c 0,-1.108 0.892,-2 2,-2 z" stroke="currentColor"/>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" id="g1" transform="translate(-0.4)">
+    <circle cx="8" cy="8.5" r="4.5" stroke="currentColor" class="ColorScheme-Text" id="circle1"/>
+    <path d="m 3.5,8.5 h 9" stroke="currentColor" class="ColorScheme-Text" id="path1"/>
   </g>
 </svg>
