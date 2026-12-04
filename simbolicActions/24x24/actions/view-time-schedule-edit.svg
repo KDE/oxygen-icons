@@ -1,8 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}</style></defs>
-  <g transform="translate(1,1)"><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M1.5 5.5v-2a2 2 0 0 1 2-2h15a2 2 0 0 1 2 2v2M1.5 7.5v10a2 2 0 0 0 2 2h2m11 0h2a2 2 0 0 0 2-2v-3M1.5 7.5h15M5.5 .5v3m10-3v3" stroke="currentColor" class="ColorScheme-Text"/><path d="M4.5 10.5h5m-5-1v2m5-2v2m-3 3h3" stroke="currentColor" class="ColorScheme-Text"/>
+  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style></defs>
+  <g transform="translate(1,1)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="ColorScheme-Text" fill="currentColor" fill-opacity=".1" d="M2 3h3l1 1h2l1-1h4l1 1h2l1-1h3v3.5H2z"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M1.5 4.5v-.5A1.5 1.5 0 0 1 3 2.5h2.5q.5 0 .5.5t.5.5h1.5q.5 0 .5-.5t.5-.5h5q.5 0 .5.5t.5.5h1.5q.5 0 .5-.5t.5-.5H19A1.5 1.5 0 0 1 20.5 4v2M1.5 7.5v11a2 2 0 0 0 2 2h4M16.5 20.5h2a2 2 0 0 0 2-2v-3 M1.5 6.5h16M6.5 1.5H8m7 0h1.5"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M4.5 10.5h5m-5-1v2m5-2v2m-3 3h3"/>
   </g>
   <g transform="translate(-.063804 .25479)" id="g8">
     <g class="ColorScheme-Text" transform="matrix(.91355 0 0 .91279 9.2619 1.3912)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" style="paint-order:stroke fill markers;stroke-width:1.0951" id="g7">
