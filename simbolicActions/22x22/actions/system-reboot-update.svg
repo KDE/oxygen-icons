@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22" height="22" viewBox="0 0 22 22">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" version="1.1" id="svg3">
   <defs id="defs1">
     <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
     <linearGradient id="linearGradient2">
@@ -8,7 +8,7 @@
     </linearGradient>
     <linearGradient xlink:href="#linearGradient2" id="reboot-fade" gradientUnits="userSpaceOnUse" x1="8" y1="8" x2="16" y2="12"/>
   </defs>
-  <path class="ColorScheme-Text" d="M10 20.5H3.5a2 2 0 0 1-2-2V3.5a2 2 0 0 1 2-2H18.5a2 2 0 0 1 2 2V9.0" fill="none" stroke="currentColor" stroke-linecap="round"/>
-  <path class="ColorScheme-Highlight" d="M14.5 10.5a4.75 4.75 0 1 1-4-4.7m-3.5-.3h3.5V9" fill="none" stroke="url(#reboot-fade)" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="ColorScheme-Highlight" d="M 14.5 14.05 V 11.2 Q 14.5 10.5 15.2 10.5 H 17.8 Q 18.5 10.5 18.5 11.2 V 14.05 Q 18.5 14.5 18.95 14.5 H 20.8 Q 21.6 14.5 21.18 15.15 L 16.86 20.610000000000003 Q 16.5 21.07 16.14 20.610000000000003 L 11.7 15.15 Q 11.24 14.5 12.1 14.5 H 14.05 Q 14.5 14.5 14.5 14.05 Z" fill="currentColor" fill-opacity=".4" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="ColorScheme-Text" d="M10 20.5H3.5a2 2 0 0 1-2-2V3.5a2 2 0 0 1 2-2H18.5a2 2 0 0 1 2 2V9.0" fill="none" stroke="currentColor" stroke-linecap="round" id="path1"/>
+  <path class="ColorScheme-Highlight" d="m 14.5,10.5 c -0.0089,4.413911 -5.5068349,6.429486 -8.3670339,3.068752 C 4.3432268,11.465808 4.7966293,8.6799193 6.4545824,7.0599365 M 6,4.5 H 9.5 V 8" fill="none" stroke="url(#reboot-fade)" stroke-linecap="round" stroke-linejoin="round" id="path2"/>
+  <path class="ColorScheme-Highlight" d="M 14.5 14.05 V 11.2 Q 14.5 10.5 15.2 10.5 H 17.8 Q 18.5 10.5 18.5 11.2 V 14.05 Q 18.5 14.5 18.95 14.5 H 20.8 Q 21.6 14.5 21.18 15.15 L 16.86 20.610000000000003 Q 16.5 21.07 16.14 20.610000000000003 L 11.7 15.15 Q 11.24 14.5 12.1 14.5 H 14.05 Q 14.5 14.5 14.5 14.05 Z" fill="currentColor" fill-opacity=".4" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" id="path3"/>
 </svg>
