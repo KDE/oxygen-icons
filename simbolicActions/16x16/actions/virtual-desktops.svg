@@ -1,11 +1,29 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style></defs>
-  <g class="ColorScheme-Text" fill="none" stroke="currentColor">
-    <rect x=".5" y="2.5" width="6" height="4" rx="1" stroke="currentColor" class="ColorScheme-Text"/>
-    <rect x=".5" y="2.5" width="6" height="4" rx="1" transform="translate(8 0)" stroke="currentColor" class="ColorScheme-Text"/>
-    <rect x=".5" y="2.5" width="6" height="4" rx="1" transform="translate(0 7)" stroke="currentColor" class="ColorScheme-Text"/>
-    <rect x=".5" y="2.5" width="6" height="4" rx="1" transform="translate(8 7)" stroke="currentColor" class="ColorScheme-Text"/>
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
+    <linearGradient id="desktop-1" gradientUnits="userSpaceOnUse" x1="0" y1="7" x2="0" y2="9.5">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="desktop-2" gradientUnits="userSpaceOnUse" x1="8.5" y1="0" x2="5.5" y2="0">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="desktop-3" gradientUnits="userSpaceOnUse" x1="6.5" y1="0" x2="9.5" y2="0">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="desktop-4" gradientUnits="userSpaceOnUse" x1="0" y1="9.5" x2="0" y2="5.5">
+      <stop class="ColorScheme-Text" offset="0" stop-color="currentColor"/>
+      <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M.5 9.5v-6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4" stroke="url(#desktop-1)"/>
+    <path d="M5.5 2.5h8a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-2" stroke="url(#desktop-2)"/>
+    <path d="M9.5 13.5h-8a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" stroke="url(#desktop-3)"/>
+    <path d="M14.5 5.5v7a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1h4" stroke="url(#desktop-4)"/>
+    <path class="ColorScheme-Highlight" d="M2.5 4.5h2M10.5 11.5h2" stroke="currentColor"/>
   </g>
-  <path class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" d="M2.5 4.5h2M10.5 11.5h2"/>
 </svg>
