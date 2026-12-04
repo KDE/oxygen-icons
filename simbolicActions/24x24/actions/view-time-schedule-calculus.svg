@@ -1,11 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style></defs>
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
+  </defs>
   <g transform="translate(1,1)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path class="ColorScheme-Text" stroke="currentColor" d="M1.5 5.5v-2a2 2 0 0 1 2-2h15a2 2 0 0 1 2 2v3M1.5 7.5v10a2 2 0 0 0 2 2h6M1.5 7.5h8M5.5 .5v3m10-3v3"/>
-    <path class="ColorScheme-Text" stroke="currentColor" d="M4.5 11.5h5m-5-1v2m5-2v2"/>
+    <path class="ColorScheme-Text" fill="currentColor" fill-opacity=".1" d="M2 3h3l1 1h2l1-1h4l1 1h2l1-1h3v3.5H2z"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M 1.5,4.5 V 4 C 1.5,3.1715729 2.1715729,2.5 3,2.5 H 5.5 C 5.8333333,2.5 6,2.6666667 6,3 6,3.3333333 6.1666667,3.5 6.5,3.5 H 8 C 8.3333333,3.5 8.5,3.3333333 8.5,3 8.5,2.6666667 8.6666667,2.5 9,2.5 h 5 c 0.333333,0 0.5,0.1666667 0.5,0.5 0,0.3333333 0.166667,0.5 0.5,0.5 h 1.5 C 16.833333,3.5 17,3.3333333 17,3 17,2.6666667 17.166667,2.5 17.5,2.5 H 19 c 0.828427,0 1.5,0.6715729 1.5,1.5 V 6 M 1.5,7.5 v 11 c 0,1.104569 0.8954305,2 2,2 h 6 m -8,-14 h 17 m -12,-5 H 8 m 7,0 h 1.5"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M4.5 10.5h5m-5-1v2m5-2v2"/>
     <rect class="ColorScheme-Text" stroke="currentColor" x="11.5" y="8.5" width="9" height="12" rx="1.5"/>
-    <path class="ColorScheme-Highlight" stroke="currentColor" d="M13.5 11.5h5"/>
-    <path class="ColorScheme-Text" stroke="currentColor" d="M13.5 14.5h.01m2.49 0h.01m2.49 0h.01M13.5 17.5h.01m2.49 0h.01m2.49 0h.01"/>
+    <rect class="ColorScheme-Highlight" stroke="currentColor" x="13.5" y="10.5" width="5" height="2" rx=".5" fill="currentColor" fill-opacity=".12"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M13.5 15.5h.5m2 0h.5m2 0h.01M13.5 18h.5m2 0h.5m2 0h.01"/>
   </g>
 </g></svg>
