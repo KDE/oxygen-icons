@@ -2,8 +2,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
   <defs><style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-NegativeText {color:#a30000}</style></defs>
   <g transform="translate(1,1)"><rect class="ColorScheme-Text" x="1.5" y="1.5" width="19.0" height="19.0" rx="2" fill="none" stroke="currentColor"/>
-  <g class="ColorScheme-NegativeText" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-linejoin="round">
-    <rect x="9.5" y="4.5" width="3.0" height="7.0" rx="1.5" fill="currentColor" class="ColorScheme-NegativeText" stroke="currentColor"/>
-    <path d="M6.822 6.521A6.5 6.5 0 1 0 15.178 6.521A1.0 1.0 0 0 0 13.893 8.053A4.5 4.5 0 1 1 8.107 8.053A1.0 1.0 0 0 0 6.822 6.521Z" fill="currentColor" class="ColorScheme-NegativeText" stroke="currentColor"/>
-  </g>
+  <path class="ColorScheme-NegativeText" d="M10.5 4.5v6m-3.54-3.71a5.5 5.5 0 1 0 7.08 0" fill="none" stroke="currentColor" stroke-linecap="round"/>
 </g></svg>
