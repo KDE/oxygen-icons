@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <defs><style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style></defs>
-  <rect class="ColorScheme-Text" x="1.5" y="1.5" width="13" height="13" rx="2" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="M7.500 4.000 A0.5 0.5 0 0 1 8.500 4.000 L8.500 6.793 L10.475 4.818 A0.5 0.5 0 0 1 11.182 5.525 L9.207 7.500 L12.000 7.500 A0.5 0.5 0 0 1 12.000 8.500 L9.207 8.500 L11.182 10.475 A0.5 0.5 0 0 1 10.475 11.182 L8.500 9.207 L8.500 12.000 A0.5 0.5 0 0 1 7.500 12.000 L7.500 9.207 L5.525 11.182 A0.5 0.5 0 0 1 4.818 10.475 L6.793 8.500 L4.000 8.500 A0.5 0.5 0 0 1 4.000 7.500 L6.793 7.500 L4.818 5.525 A0.5 0.5 0 0 1 5.525 4.818 L7.500 6.793 Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1" id="svg1">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
+  </defs>
+  <path id="rect1" class="ColorScheme-Text" style="fill:none" d="m 2.5,1.5 h 10 c 1.108,0 2,0.892 2,2 v 10 c 0,1.108 -0.892,2 -2,2 h -10 c -1.108,0 -2,-0.892 -2,-2 v -10 c 0,-1.108 0.892,-2 2,-2 z" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="m 6.5624984,3.9999999 c 3.65e-4,-1.2496343 1.8753681,-1.2496343 1.8750031,0 V 6.236875 L 10.140632,4.53375 c 0.88362,-0.853457 2.179086,0.4420056 1.325628,1.3256249 L 9.7631285,7.5625001 h 2.2368835 c 1.249636,3.65e-4 1.249636,1.8753649 0,1.8749999 H 9.7631285 l 1.7031315,1.703124 c 0.853462,0.883619 -0.442008,2.179086 -1.325628,1.325625 L 8.4375015,10.763125 v 2.236874 c -3.65e-4,1.249634 -1.8753681,1.249634 -1.8750031,0 V 10.763125 L 4.8593673,12.466249 C 3.9757474,13.319675 2.6803123,12.024242 3.5337402,11.140624 L 5.2368711,9.4375 H 2.9999878 c -1.2496362,-3.65e-4 -1.2496362,-1.8753649 0,-1.8749999 H 5.2368711 L 3.5337402,5.8593749 C 2.6803161,4.9757565 3.9757475,3.6803273 4.8593673,4.53375 l 1.7031311,1.703125 z" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="0.999997" stroke-linejoin="round" id="path1"/>
 </svg>
