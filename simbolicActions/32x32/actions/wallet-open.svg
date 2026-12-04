@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" version="1.1" id="svg6">
+  
+  <defs id="defs1">
+    
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
+  </defs>
+  <path class="ColorScheme-Text" d="M 7.5,11.5 V 7 A 2.5,2.5 135 0 1 10,4.5 H 23 A 2.5,2.5 45 0 1 25.5,7 v 2.5" stroke="currentColor" opacity="0.55" id="path1" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+  <path class="ColorScheme-Highlight" d="m 13.5,9.2 3,-3 3.2,3" stroke="currentColor" opacity="0.75" id="path3" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+  <path class="ColorScheme-Text" d="m 7.5,13.5 c 0,-1.656854 1.3431458,-3 3,-3 h 15 c 1.656854,0 3,1.343146 3,3 v 11 c 0,1.656854 -1.343146,3 -3,3 h -15 c -1.6568542,0 -3,-1.343146 -3,-3 v -2" stroke="currentColor" id="path4" style="fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:0.485776"/>
+  <path class="ColorScheme-Text" d="m 10.5,13.5 h 14" stroke="currentColor" opacity="0.45" id="path5" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+  <path class="ColorScheme-Text" d="m 5.5893415,15.5 h 0.9562247 c 2.4518573,0 2.4518573,5 0,5 H 3.2355575 C 2.8293203,20.5 2.5,20.052285 2.5,19.5 v -3 c 0,-0.552285 0.3293203,-1 0.7355575,-1 H 3.971115" fill="currentColor" fill-opacity="0.1" stroke="currentColor" id="path6" style="stroke-width:0.999999;stroke-linecap:round;stroke-linejoin:round"/>
+  <ellipse class="ColorScheme-Highlight" cx="6.4133301" cy="18" fill="currentColor" id="circle6" style="stroke-width:1;stroke-linecap:round;stroke-linejoin:round" rx="0.78666824" ry="1"/>
+  <path class="ColorScheme-Text" d="m 4.5,13.5 c 0,-1.656854 1.3431458,-3 3,-3 h 18 c 1.656854,0 3,1.343146 3,3 v 11 c 0,1.656854 -1.343146,3 -3,3 h -18 c -1.6568542,0 -3,-1.343146 -3,-3 v -2" stroke="currentColor" id="path7" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+</svg>
