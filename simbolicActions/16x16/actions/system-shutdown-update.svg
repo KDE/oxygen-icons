@@ -3,9 +3,9 @@
   <defs id="defs1">
     <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-NegativeText {color:#a30000} .ColorScheme-Highlight {color:#3daee9}</style>
   </defs>
-  <path class="ColorScheme-Text" d="M 10,14.5 H 3.5 c -1.1045695,0 -2,-0.895431 -2,-2 v -9 c 0,-1.1045695 0.8954305,-2 2,-2 h 9 c 1.104569,0 2,0.8954305 2,2 v 3" fill="none" stroke="currentColor" stroke-linecap="round" id="path1"/>
+  <path class="ColorScheme-Text" d="M 10,15.5 H 2.5 c -1.1045695,0 -2,-0.895431 -2,-2 v -10 c 0,-1.1045695 0.8954305,-2 2,-2 h 10 c 1.104569,0 2,0.8954305 2,2 v 3" fill="none" stroke="currentColor" stroke-linecap="round" id="path1"/>
   <g class="ColorScheme-NegativeText" fill="none" fill-opacity=".3" stroke="currentColor" stroke-linejoin="round" stroke-width="1" stroke-linecap="round" id="g2">
     <path d="M6.5 3.5v3M4.5 5.25a3 3 0 1 0 4 0" stroke="currentColor" class="ColorScheme-NegativeText" id="path2"/>
   </g>
-  <path class="ColorScheme-Highlight" d="M11.5 8.5h2v3h2l-3 3-3-3h2z" fill="currentColor" fill-opacity=".4" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" id="path3"/>
+  <path class="ColorScheme-Highlight" d="m 11.5,8.5 h 2 v 3 h 2 l -3,4 -3,-4 h 2 z" fill="currentColor" fill-opacity="0.4" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" id="path3"/>
 </svg>
