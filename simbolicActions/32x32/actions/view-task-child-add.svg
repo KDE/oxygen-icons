@@ -4,13 +4,13 @@
      .ColorScheme-Text { color:#232629; }
      .ColorScheme-Highlight { color:#3daee9; }
    </style>
-  </defs>
-  <path class="ColorScheme-Text" d="M4 6h4l1 1h3l1-1h4v4H4Z" fill="currentColor" fill-rule="evenodd" opacity=".1" stroke-linecap="round" stroke-linejoin="round" style="opacity:.1" paint-order="stroke fill markers" id="path1"/>
-  <g stroke="currentColor" id="g3">
-    <path class="ColorScheme-Text" d="M 3.4998,11.619 V 25.38 c 0,1.1703 0.94873,2.119 2.119,2.119 h 6.88 M 17.5,5.5 h -3.956 c -0.5767,0 -1.0442,0.4675 -1.0442,1.0442 -0.02395,0.55275 -0.49145,0.98143 -1.0442,0.95749 H 9.544 c -0.5767,0 -1.0442,-0.4675 -1.0442,-1.0442 C 8.475847,5.90474 8.00835,5.47606 7.4556,5.5 l -2.0584,3e-7 c -1.0488,1e-7 -1.8991,0.85024 -1.8991,1.8991 v 1.2808 c 0,1.0082 0.81162,1.8197997 1.8198,1.8197997 h 15.18" style="fill:none;stroke-width:0.99997;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke" stroke="currentColor" id="path2"/>
-    <path class="ColorScheme-Text" d="m9.4224 4.5h2.2177" style="fill:none;paint-order:markers fill stroke;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" id="path3"/>
-    </g>
-  <path class="ColorScheme-Text" d="M6.5 14.5l1 1 2-2m-3 6l1 1 2-2m-3 6l1 1 2-2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  
+    
+    
+    </defs>
+  <path class="ColorScheme-Text" d="m 4,6 h 4 l 1,1 h 3 l 1,-1 h 7.029586 v 4 H 4 Z" fill="currentColor" fill-rule="evenodd" opacity=".1" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.1" paint-order="stroke fill markers" id="path1"/>
+  <path class="ColorScheme-Text" d="M 3.4998,11.619 V 25.38 c 0,1.1703 0.94873,2.119 2.119,2.119 h 6.88 M 17.5,5.5 h -3.956 c -0.5767,0 -1.0442,0.4675 -1.0442,1.0442 -0.02395,0.55275 -0.49145,0.98143 -1.0442,0.95749 H 9.544 c -0.5767,0 -1.0442,-0.4675 -1.0442,-1.0442 C 8.475847,5.90474 8.00835,5.47606 7.4556,5.5 l -2.0584,3e-7 c -1.0488,1e-7 -1.8991,0.85024 -1.8991,1.8991 v 1.2808 c 0,1.0082 0.81162,1.8197997 1.8198,1.8197997 h 15.18" style="fill:none;stroke-width:0.99997;stroke-linecap:round;stroke-linejoin:round;paint-order:fill markers stroke" stroke="currentColor" id="path2"/><path class="ColorScheme-Text" d="m 9.4224,4.5 h 2.2177" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5;paint-order:markers fill stroke" stroke="currentColor" id="path3"/>
+  <path class="ColorScheme-Text" d="M6.5 14.5l1 1 2-2m-3 6l1 1 2-2m-3 6l1 1 2-2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" id="path4"/>
   <g transform="translate(15 13)" id="g26"><path class="ColorScheme-Text" d="M 15.133,3.8673 V 6.1335 H 0.867 V 3.8673 Z" fill="currentColor" fill-rule="evenodd" opacity=".1" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.1" paint-order="stroke fill markers" id="path15"/>
  <g class="ColorScheme-Text" transform="matrix(1.3529,0,0,1.3529,-1.8824,-1.8824)" style="stroke-width:.73913" id="g17">
   <g style="stroke-width:.73913" id="g16">
@@ -30,6 +30,6 @@
   <rect class="ColorScheme-Text" x="12.5" y="13.5" width="1" height="1" rx="0.30000001" ry="0.30000001" opacity="0.3" stroke="currentColor" id="rect25"/>
  </g>
 </g>
-  <path class="ColorScheme-Highlight" fill="currentColor" fill-opacity=".26" d="M24.25 2.5h.5q.75 0 .75.75V6q0 .5.5.5h2.75q.75 0 .75.75v.5q0 .75-.75.75H26q-.5 0-.5.5v2.75q0 .75-.75.75h-.5q-.75 0-.75-.75V9q0-.5-.5-.5h-2.75q-.75 0-.75-.75v-.5q0-.75.75-.75H23q.5 0 .5-.5V3.25q0-.75.75-.75z"/>
-  <path class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round" d="M24.25 2.5h.5q.75 0 .75.75V6q0 .5.5.5h2.75q.75 0 .75.75v.5q0 .75-.75.75H26q-.5 0-.5.5v2.75q0 .75-.75.75h-.5q-.75 0-.75-.75V9q0-.5-.5-.5h-2.75q-.75 0-.75-.75v-.5q0-.75.75-.75H23q.5 0 .5-.5V3.25q0-.75.75-.75z"/>
+  <path class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.26" d="m 24.25,1.5 h 1.5 c 0.5,0 0.75,0.25 0.75,0.75 V 5 c 0,0.3333333 0.166667,0.5 0.5,0.5 h 2.75 c 0.5,0 0.75,0.25 0.75,0.75 v 1.5 c 0,0.5 -0.25,0.75 -0.75,0.75 H 27 c -0.333333,0 -0.5,0.1666667 -0.5,0.5 v 2.75 c 0,0.5 -0.25,0.75 -0.75,0.75 h -1.5 c -0.5,0 -0.75,-0.25 -0.75,-0.75 V 9 C 23.5,8.6666667 23.333333,8.5 23,8.5 H 20.25 C 19.75,8.5 19.5,8.25 19.5,7.75 v -1.5 c 0,-0.5 0.25,-0.75 0.75,-0.75 H 23 c 0.333333,0 0.5,-0.1666667 0.5,-0.5 V 2.25 c 0,-0.5 0.25,-0.75 0.75,-0.75 z" id="path5"/>
+  <path class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round" d="m 24.25,1.5 h 1.5 c 0.5,0 0.75,0.25 0.75,0.75 V 5 c 0,0.3333333 0.166667,0.5 0.5,0.5 h 2.75 c 0.5,0 0.75,0.25 0.75,0.75 v 1.5 c 0,0.5 -0.25,0.75 -0.75,0.75 H 27 c -0.333333,0 -0.5,0.1666667 -0.5,0.5 v 2.75 c 0,0.5 -0.25,0.75 -0.75,0.75 h -1.5 c -0.5,0 -0.75,-0.25 -0.75,-0.75 V 9 C 23.5,8.6666667 23.333333,8.5 23,8.5 H 20.25 C 19.75,8.5 19.5,8.25 19.5,7.75 v -1.5 c 0,-0.5 0.25,-0.75 0.75,-0.75 H 23 c 0.333333,0 0.5,-0.1666667 0.5,-0.5 V 2.25 c 0,-0.5 0.25,-0.75 0.75,-0.75 z" id="path6"/>
 </svg>
