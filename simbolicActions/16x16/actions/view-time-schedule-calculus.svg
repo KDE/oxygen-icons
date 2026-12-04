@@ -1,12 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style></defs>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path class="ColorScheme-Text" fill="currentColor" fill-opacity=".1" d="M1 2h2l.5 1h2l.5-1h4l.5 1h2l.5-1h1v2.5H1z"/>
-    <path class="ColorScheme-Text" stroke="currentColor" d="M.5 3.5v-1a1 1 0 0 1 1-1h1q.5 0 .5.5t.5.5h2q.5 0 .5-.5t.5-.5h3q.5 0 .5.5t.5.5h2q.5 0 .5-.5t.5-.5a1 1 0 0 1 1 1v2M.5 5.5v7a1 1 0 0 0 1 1h4m-5-9h12M3.5 .5h2m5 0h2"/>
-    <path class="ColorScheme-Text" stroke="currentColor" d="M2.5 7.5h4m-4-1v2m4-2v2"/>
-    <rect class="ColorScheme-Text" x="8.5" y="7.5" width="7" height="8" rx="1" stroke="currentColor"/>
-    <path class="ColorScheme-Highlight" d="M10.5 9.5h3" stroke="currentColor"/>
-    <path class="ColorScheme-Text" d="M10.5 11.5h.01M13.5 11.5h.01M10.5 13.5h.01M13.5 13.5h.01" stroke="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1" id="svg5">
+  <defs id="defs1">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text{color:#232629}.ColorScheme-Highlight{color:#3daee9}</style>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" id="g5">
+    <path class="ColorScheme-Text" fill="currentColor" fill-opacity=".1" d="M1 2h2l.5 1h2l.5-1h4l.5 1h2l.5-1h1v2.5H1z" id="path1"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="m 0.5,3.5 v -1 c 0,-0.5522847 0.44771525,-1 1,-1 h 1 C 2.8333333,1.5 3,1.6666667 3,2 3,2.3333333 3.1666667,2.5 3.5,2.5 h 2 C 5.8333333,2.5 6,2.3333333 6,2 6,1.6666667 6.1666667,1.5 6.5,1.5 h 3 c 0.3333333,0 0.5,0.1666667 0.5,0.5 0,0.3333333 0.166667,0.5 0.5,0.5 h 2 C 12.833333,2.5 13,2.3333333 13,2 c 0,-0.3333333 0.166667,-0.5 0.5,-0.5 0.552285,0 1,0.4477153 1,1 v 3 m -14,1 v 6 c 0,0.552285 0.44771525,1 1,1 h 5 m -6,-9 h 12 m -9,-4 h 2 m 5,0 h 2" id="path2"/>
+    <path class="ColorScheme-Text" stroke="currentColor" d="M2.5 7.5h4m-4-1v2m4-2v2" id="path3"/>
+    <rect class="ColorScheme-Text" x="8.5" y="7.5" width="7" height="8" rx="1" stroke="currentColor" id="rect3"/>
+    <path class="ColorScheme-Highlight" d="M10.5 9.5h3" stroke="currentColor" id="path4"/>
+    <path class="ColorScheme-Text" d="M10.5 11.5h.01M13.5 11.5h.01M10.5 13.5h.01M13.5 13.5h.01" stroke="currentColor" id="path5"/>
   </g>
 </svg>
