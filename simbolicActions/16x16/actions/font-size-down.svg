@@ -6,7 +6,7 @@
   </defs>
   <g transform="translate(-0.65 -0.35) scale(0.55) translate(-4 -3)" id="g2">
     <g fill="none" stroke="currentColor" stroke-linecap="round" id="g1">
-      <path class="ColorScheme-Text" d="m 17.501,24.066 1.351,4.3752 M 10.8155,22.5 h 3.839 c 1.1479,0 1.9627,-1.1328 1.6108,-2.2392 l -2.6058,-8.1929 c -0.19308,-0.60708 -1.0412,-0.60709 -1.2343,-2.2e-5 l -5.2106,16.38" opacity=".6" stroke-linejoin="round" style="opacity:1" stroke="currentColor" stroke-width="1.8181818181818181" id="path1"/>
+      <path class="ColorScheme-Text" d="m 17.417525,24.293273 1.351,4.3752 m -8.0365,-5.9412 h 3.839 c 1.1479,0 1.9627,-1.1328 1.6108,-2.2392 l -2.6058,-8.1929 c -0.19308,-0.60708 -1.0412,-0.60709 -1.2343,-2.2e-5 l -5.2105996,16.38" opacity=".6" stroke-linejoin="round" style="opacity:1" stroke="currentColor" stroke-width="1.81818" id="path1"/>
     </g>
   </g>
   <g transform="translate(-0.65 -0.35) scale(0.55) translate(15.85 14.45) scale(.575)" id="g4">
