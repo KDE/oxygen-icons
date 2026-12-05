@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" version="1.1" viewBox="0 0 24 24" id="svg1">
+  <defs id="defs1">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }
+.ColorScheme-Highlight { color:#3daee9; }</style>
+  </defs>
+  <g transform="translate(1,1)"><g id="standalone-font" transform="translate(-4 3) matrix(0.75 0 0 0.75 1.25 -1.375)">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" id="g1">
+      <path id="font-letter" class="ColorScheme-Text" d="M 17.241526,19.225696 18.1765,22.2536 18.852,24.4412 M 9.538553,21.345004 10.094154,20.023853 A 2.4885651,2.4885651 146.40443 0 1 12.388122,18.5 H 14.6545 c 1.1479,0 1.9627,-1.1328 1.6108,-2.2392 L 13.6595,8.0679 C 13.46642,7.46082 12.6183,7.46081 12.4252,8.0678778 L 6.9302021,22.728665 a 2.3773419,2.3773419 145.35988 0 1 -2.2333047,1.542963" opacity=".6" stroke-linejoin="round" style="opacity:1" stroke="currentColor" stroke-width="1.3333333333333333"/>
+    </g>
+  </g>
+  <g transform="translate(0 -11) translate(-1.3000000000000007 -2.0599999999999987) scale(0.76)">
+    <path d="m22 19v4.1666a.83338.83338 0 01-.83338.83338h-4.1666v2h4.1666a.83338.83338 0 01.83338.83338v4.1666h2v-4.1666a.83338.83338 0 01.83338-.83338h4.1666v-2h-4.1666a.83338.83338 0 01-.83338-.83338v-4.1666z" style="fill-opacity:.25734;fill:#3ab8ff;paint-order:markers fill stroke"/>
+    <g transform="matrix(1.3529,0,0,1.3509,1.1177,1.4737)">
+      <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73971" style="stroke-width:0.9733026315789474">
+        <path d="m 19.7,16.305 -2.1537,-3.4e-5 c -0.14682,0 -0.26581,-0.11945 -0.26568,-0.26671 l 0.0027,-2.9271 c 3.81e-4,-0.28014 -0.22659,-0.50744 -0.50672,-0.50747 H 15.574 c -0.28057,-4.48e-4 -0.50823,0.22691 -0.50817,0.50747 v 2.9271 c 0,0.1473 -0.11906,0.26671 -0.26592,0.26671 h -2.9231 c -0.28015,-6.4e-5 -0.50717,0.22794 -0.50672,0.50892 v 1.1942 c -1.3e-4,0.28085 0.2267,0.50867 0.50672,0.50892 l 2.9231,0.0027 c 0.1469,1.35e-4 0.26592,0.11961 0.26592,0.26695 v 2.9328 c -6.4e-5,0.28057 0.2276,0.50792 0.50817,0.50747 h 1.1925 c 0.28044,1.29e-4 0.50791,-0.22704 0.50817,-0.50747 l 0.0086,-2.8231 c 0,-0.20474 0.16544,-0.37075 0.36958,-0.37085 l 2.8194,-0.0013 c 0.27972,3.82e-4 0.50669,-0.22692 0.50672,-0.50747 l 3.69e-4,-0.45096 c 6.08e-4,-0.695726 -0.563073,-1.260124 -1.2588,-1.2604 l -1.2814,-5.55e-4" style="stroke-width:0.9733026315789474" stroke="currentColor" class="ColorScheme-Text"/>
+      </g>
+    </g>
+    </g>
+</g></svg>
