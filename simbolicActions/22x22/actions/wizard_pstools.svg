@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" version="1.1" viewBox="0 0 22 22">
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" version="1.1" viewBox="0 0 22 22" id="svg5">
+  <defs id="defs1">
     <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }
 .ColorScheme-Highlight { color:#3daee9; }</style>
   </defs>
-  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M3.5 4.5v-3h7v3m-7 7h-1a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-1" stroke="currentColor" class="ColorScheme-Text"/>
-    <path d="M3.5 9.5h7v4h-7z" stroke="currentColor" class="ColorScheme-Text"/>
-    <path d="m10.5 18.5 8-8q.5-.5 1 0l1 1q.5.5 0 1l-8 8q-.5.5-1 0l-1-1q-.5-.5 0-1z" fill="currentColor" fill-opacity=".1" class="ColorScheme-Text" stroke="currentColor"/>
-    <path d="m16.5 12.5 2 2" stroke="currentColor" class="ColorScheme-Text"/>
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" id="g4">
+    <path d="M 3.5,4.5 V 1.0579627 A 0.5579627,0.5579627 135 0 1 4.0579627,0.5 H 8.9532281 A 1.5467719,1.5467719 45 0 1 10.5,2.0467719 V 4.5 m -7,7 h -2 c -0.55228475,0 -1,-0.447715 -1,-1 v -5 c 0,-0.5522847 0.44771525,-1 1,-1 h 11 c 0.552285,0 1,0.4477153 1,1 v 5 c 0,0.552285 -0.447715,1 -1,1 h -2" id="path1" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="M 3.8370158,9.5 H 10.162984 A 0.33701578,0.33701578 45 0 1 10.5,9.8370158 l 0,3.3259682 A 0.33701578,0.33701578 135 0 1 10.162984,13.5 l -6.3259682,0 A 0.33701578,0.33701578 45 0 1 3.5,13.162984 l 0,-3.3259682 A 0.33701578,0.33701578 135 0 1 3.8370158,9.5 Z" id="path2" stroke="currentColor" class="ColorScheme-Text"/>
+    <path d="m10.5 18.5 8-8q.5-.5 1 0l1 1q.5.5 0 1l-8 8q-.5.5-1 0l-1-1q-.5-.5 0-1z" fill="currentColor" fill-opacity=".1" id="path3" class="ColorScheme-Text" stroke="currentColor"/>
+    <path d="m16.5 12.5 2 2" id="path4" stroke="currentColor" class="ColorScheme-Text"/>
   </g>
-  <g class="ColorScheme-Highlight" fill="currentColor">
-    <circle cx="3.5" cy="6.5" r=".55" fill="currentColor" class="ColorScheme-Highlight"/>
-    <path d="M16 5h1v2h2v1h-2v2h-1V8h-2V7h2zm4 3h1v1h-1z" fill="currentColor" class="ColorScheme-Highlight"/>
+  <g class="ColorScheme-Highlight" fill="currentColor" id="g5">
+    <circle cx="2.5" cy="6.5" r="0.55000001" id="circle4" fill="currentColor" class="ColorScheme-Highlight"/>
+    <path d="M16 5h1v2h2v1h-2v2h-1V8h-2V7h2zm4 3h1v1h-1z" id="path5" fill="currentColor" class="ColorScheme-Highlight"/>
   </g>
 </svg>
