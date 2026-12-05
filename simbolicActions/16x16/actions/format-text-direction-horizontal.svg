@@ -6,6 +6,6 @@
   <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <path class="ColorScheme-Text" transform="translate(-2.8 -1.7) scale(0.52)" stroke-width="1.92308" d="m17.501 20.066 1.351 4.3752m-8.0365-5.9412h3.839c1.1479 0 1.9627-1.1328 1.6108-2.2392l-2.6058-8.1929c-.19308-.60708-1.0412-.60709-1.2343-2.22e-5l-5.2106 16.38" stroke="currentColor"/>
     <path class="ColorScheme-Text" d="M1.5 13.5h11" stroke="currentColor"/>
-    <path class="ColorScheme-Highlight" d="M8.5 6.5h6m-2-2 2 2-2 2" stroke="currentColor"/>
+    <path class="ColorScheme-Highlight" d="M9.5 6.5h3m0-2 2 2-2 2" stroke="currentColor"/>
   </g>
 </svg>
