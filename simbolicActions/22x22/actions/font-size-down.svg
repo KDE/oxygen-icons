@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" version="1.1" viewBox="0 0 22 22">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }
+.ColorScheme-Highlight { color:#3daee9; }</style>
+  </defs>
+  <g transform="translate(-0.45 -0.35) scale(0.74) translate(-4 -3)">
+    <g fill="none" stroke="currentColor" stroke-linecap="round">
+      <path class="ColorScheme-Text" d="m 17.501,24.066 1.351,4.3752 M 10.8155,22.5 h 3.839 c 1.1479,0 1.9627,-1.1328 1.6108,-2.2392 l -2.6058,-8.1929 c -0.19308,-0.60708 -1.0412,-0.60709 -1.2343,-2.2e-5 l -5.2106,16.38" opacity=".6" stroke-linejoin="round" style="opacity:1" stroke="currentColor" stroke-width="1.3513513513513513"/>
+    </g>
+  </g>
+  <g transform="translate(-0.45 -0.35) scale(0.74) translate(15.85 14.45) scale(.575)">
+    <g fill="none" stroke="currentColor" stroke-linecap="round">
+      <path class="ColorScheme-Text" d="m 18.285669,14.105823 1.588278,5.116854 m -8.578398,-6.94831 h 3.643684 c 1.349507,0 2.307413,-1.324826 1.893708,-2.6187747 L 13.769481,0.07388779 C 13.54249,-0.63610024 12.545413,-0.63611193 12.318398,0.07386183 L 6.1926526,19.230486" opacity=".6" stroke-linejoin="round" style="opacity:1" stroke="currentColor" stroke-width="2.350189189189189"/>
+    </g>
+  </g>
+  <path class="ColorScheme-Highlight" d="M17.5 1.5v3m-2.5 0 2.5 2.5L20 4.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3513513513513513"/>
+</svg>
