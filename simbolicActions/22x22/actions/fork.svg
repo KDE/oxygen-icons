@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" version="1.1">
+  <defs>
+    <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
+  </defs>
+  <g transform="translate(-0.68 -0.68) scale(0.73) rotate(42 16 16)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.36986301369863">
+    <g class="ColorScheme-Text" stroke="currentColor">
+      <path d="M 12.32418,14.603104 C 12.37246,15.936917 12.4971,17.219494 12.7,18.4 c 0.3,1.8 0.8,3.2 1.3,4.1 h 4 c 0.180117,-0.324211 0.360235,-0.713306 0.533349,-1.161938 0.218754,-0.566909 0.812309,-0.851497 1.333795,-0.540121 C 21.620726,21.844996 23.295998,23.651786 24.9,26.1 24.439968,21.423002 23.148625,17.299077 21.399287,14.50273 21.210087,14.200291 20.887714,13.719706 20.708228,13.41136 20.084222,12.339352 19.691996,11.338328 19.557452,10.048533 M 19.3,18.4 C 20.4,12 19.2,2.6 16,-1.7 13.970114,1.0276583 12.745002,5.8074858 12.401236,10.571964 12.327705,11.591077 11.706204,12.99449 11.106441,13.820202 9.101306,16.580728 7.6034794,20.981292 7.1,26.1 c 1.6448003,-2.510485 3.364542,-4.346501 5.159224,-5.378298" fill="currentColor" fill-opacity="0.05" stroke="currentColor" class="ColorScheme-Text"/>
+      <path d="M14.4 23.8h3.2" fill="none" stroke="currentColor" class="ColorScheme-Text"/>
+      <circle cx="16" cy="10" r="1.65" fill="none" stroke="currentColor" class="ColorScheme-Text"/>
+    </g>
+    <path class="ColorScheme-Highlight" d="M14.4 25.5c-1.6 2.6-.6 5.1 1.6 8.3 2.2-3.2 3.2-5.7 1.6-8.3" fill="currentColor" fill-opacity=".18" stroke="currentColor"/>
+  </g>
+</svg>
