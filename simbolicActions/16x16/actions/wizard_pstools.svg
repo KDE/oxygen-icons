@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" version="1.1" viewBox="0 0 16 16">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }
+.ColorScheme-Highlight { color:#3daee9; }</style>
+  </defs>
+  <g class="ColorScheme-Text" stroke="currentColor" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M2.5 3.5v-2h5v2" stroke="currentColor" class="ColorScheme-Text"/><path d="M1.5 3.5h7q1 0 1 1v3q0 1-1 1h-1m-4 0h-2q-1 0-1-1v-3q0-1 1-1z" stroke="currentColor" class="ColorScheme-Text"/><path d="M2.5 7.5h5v3h-5z" stroke="currentColor" class="ColorScheme-Text"/><circle class="ColorScheme-Highlight" cx="2" cy="5" r=".55" fill="currentColor" stroke="none"/></g><g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="translate(-.8 -.8) scale(0.55) translate(.5 3)" stroke-width="1.8181818181818181">
+    <path class="ColorScheme-Text" d="M 24.548444,16.782591 16.1,25.3 c -0.564359,0.568966 -0.566667,1.133333 0,1.7 l 0.5,0.5 c 0.566667,0.566667 1.133333,0.533333 1.7,-0.1 l 7.595688,-7.595688 a 0.94091392,0.94091392 93.152723 0 0 0.06905,-1.253556 l -1.416291,-1.768165" stroke="currentColor" style="opacity:0.1;fill-opacity:1;stroke:none" fill="currentColor"/>
+    <path class="ColorScheme-Text" d="M 25.115146,16.284854 16.1,25.3 a 0.95290131,0.95290131 89.33389 0 0 0.01585,1.363089 l 0.788994,0.753132 A 0.998265,0.998265 179.33389 0 0 18.3,27.4 l 7.595688,-7.595688 a 0.84267221,0.84267221 90 0 0 0,-1.191718 l -0.6102,-0.6102 a 1.3349344,1.3349344 90 0 1 0,-1.887882 l 1.048155,-1.048155 a 0.90641718,0.90641718 0.66610993 0 1 1.296595,0.01507 l 0.818834,0.857826 a 0.94956796,0.94956796 90.66611 0 1 -0.01543,1.327099 l -2.537955,2.537955" stroke="currentColor"/>
+    <path class="ColorScheme-Highlight" d="M22.5 11v3M21 12.5h3" stroke="currentColor" fill="none"/>
+    <path class="ColorScheme-Highlight" d="M29.5 11v1M29 11.5h1" stroke="currentColor" fill="none"/>
+    </g>
+</svg>
