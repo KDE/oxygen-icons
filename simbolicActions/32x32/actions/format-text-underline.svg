@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
   <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style></defs>
   <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="m 9.5,20 c -1.3333333,-1.4 -2,-3.4 -2,-6 V 6.5 l -3,-2 h 9 l -3,2 v 8.8 c 0,4.133333 2.764222,6.2 5.9,6.2 3.6,0 6.1,-2.066667 6.1,-6.2 V 6.5 l -3,-2 h 8 l -3,2 v 8.4 c 0,6.4 -2.7,9.6 -8.1,9.6 -2.4,0 -4.3,-0.733333 -5.7,-2.2" transform="translate(0 1)" fill="currentColor" fill-opacity=".1" class="ColorScheme-Text" stroke="currentColor"/>
+    <path d="M 7.5,15.3 V 6.5 l -3,-2 h 9 l -3,2 v 8.8 0.7 a 6,6 45 0 0 6,6 6,6 135 0 0 6,-6 V 15.3 6.5 l -3,-2 h 8 l -3,2 V 15.3 16 A 8.5,8.5 135 0 1 16,24.5 8.5,8.5 45 0 1 7.5,16 Z" transform="translate(0 1)" fill="currentColor" fill-opacity=".1" class="ColorScheme-Text" stroke="currentColor"/>
     <path d="m 4.5,26.5 h 23" transform="translate(0 1)" stroke="currentColor" class="ColorScheme-Text"/>
   </g>
 </svg>
