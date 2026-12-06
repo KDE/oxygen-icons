@@ -1,10 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <defs><style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style></defs>
-  <g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" transform="translate(-0.39473684210526283 -0.3421052631578947) scale(0.5263157894736842)" stroke-width="1.9000000000000001">
-    <path class="ColorScheme-Text" fill="currentColor" fill-opacity=".1" stroke="none" d="M 24.5,6.5 V 22 A 2.5,2.5 135 0 1 22,24.5 H 8 A 2.5,2.5 45 0 1 5.5,22 V 6 A 2.5,2.5 135 0 1 8,3.5 H 23 Q 24.5,3.5 24.5,6.5 Z"/>
-    <path id="rect1" class="ColorScheme-Text" fill="none" stroke="currentColor" d="M 24.5,6.5 V 22 A 2.5,2.5 135 0 1 22,24.5 H 8 A 2.5,2.5 45 0 1 5.5,22 V 6 A 2.5,2.5 135 0 1 8,3.5 h 15.033242 a 2.7406626,2.7406626 28.154966 0 1 2.280369,1.2204165 l 1.492425,2.2386371 A 4.1319768,4.1319768 73.154966 0 1 27.5,9.2510619 V 26 A 2.5,2.5 135 0 1 25,28.5 H 9 A 2.4270508,2.4270508 31.717476 0 1 6.8291797,27.158359 l -0.744934,-1.489868"/>
-    <circle class="ColorScheme-Text" cx="15.0" cy="14.0" r="5.5" stroke="currentColor" id="circle1"/>
-    <circle class="ColorScheme-Highlight" cx="15.0" cy="14.0" r="2.31" fill="currentColor" stroke="none" id="circle2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1" id="svg1">
+  <defs id="defs1">
+    <style id="current-color-scheme">.ColorScheme-Text {color:#232629} .ColorScheme-Highlight {color:#3daee9}</style>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" transform="matrix(0.59025284,0,0,0.60001112,-1.7322252,-1.6003141)" stroke-width="1.68036" id="g1">
+    <path class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1" stroke="none" d="m 24.5,6.5 v 15.000009 c 0,1.380712 -1.119288,2.5 -2.5,2.5 H 8 c -1.3807119,0 -2.5,-1.119288 -2.5,-2.5 V 6 C 5.5,4.6192881 6.6192881,3.5 8,3.5 h 15 c 1,0 1.5,1 1.5,3 z" id="path1" style="stroke-width:1.48886"/>
+    <path id="rect1" class="ColorScheme-Text" fill="none" stroke="currentColor" d="m 24.112083,7.666645 v 13.333443 c 0,1.380712 -1.119289,2.5 -2.5,2.5 H 8 c -1.3807119,0 -2.5,-1.119288 -2.5,-2.5 V 6 C 5.5,4.6192881 6.6192881,3.5 8,3.5 h 15.033242 c 0.916349,0 1.77207,0.4579679 2.280369,1.2204165 l 1.492425,2.2386371 C 27.258536,7.6378032 27.5,8.4353065 27.5,9.2510619 V 26 c 0,1.380712 -1.119288,2.5 -2.5,2.5 H 9 c -0.9192991,0 -1.7596974,-0.519395 -2.1708203,-1.341641 l -0.744934,-1.489868" style="stroke-width:1.68036"/>
+    <circle class="ColorScheme-Text" cx="15" cy="14" r="5.5" stroke="currentColor" id="circle1" style="stroke-width:1.68036"/>
+    <circle class="ColorScheme-Highlight" cx="15" cy="14" r="2.3099999" fill="currentColor" stroke="none" id="circle2" style="stroke-width:1.68036"/>
   </g>
 </svg>
