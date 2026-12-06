@@ -1,9 +1,1 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <defs><style id="current-color-scheme">.ColorScheme-Text {color:#232629}</style></defs>
-  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M4.5 3.5h-3q0 4 3.7 4m6.3-4h3q0 4-3.7 4" stroke="currentColor" class="ColorScheme-Text"/>
-    <path d="M4.5 2.5h7c0 3.8-1.2 7-3.5 7s-3.5-3.2-3.5-7z" fill="currentColor" fill-opacity=".1" class="ColorScheme-Text" stroke="currentColor"/>
-    <path d="M8 9.5v2.8m-3.5 1.2 1.5-1h4l1.5 1v1h-7z" fill="currentColor" fill-opacity=".1" class="ColorScheme-Text" stroke="currentColor"/>
-  </g>
-</svg>
+games-achievements.svg
