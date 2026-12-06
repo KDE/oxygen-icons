@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
   <defs><style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style></defs>
   <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 7.5,15.3 V 6.5 l -3,-2 h 9 l -3,2 v 8.8 0.7 a 6,6 45 0 0 6,6 6,6 135 0 0 6,-6 V 15.3 6.5 l -3,-2 h 8 l -3,2 V 15.3 16 A 8.5,8.5 135 0 1 16,24.5 8.5,8.5 45 0 1 7.5,16 Z" transform="translate(0 1)" fill="currentColor" fill-opacity=".1" class="ColorScheme-Text" stroke="currentColor"/>
+    <path d="M 5.7379131,5.036429 4.5,4.5 h 9 L 12.262087,5.036429 A 2.9251471,2.9251471 123.28565 0 0 10.5,7.7204142 V 16 c 0,3.313708 2.686292,6 6,6 3.313708,0 6,-2.686292 6,-6 V 7.7204142 A 2.9251471,2.9251471 56.714346 0 0 20.737913,5.036429 L 19.5,4.5 h 8 L 26.262087,5.036429 A 2.9251471,2.9251471 123.28565 0 0 24.5,7.7204142 V 16 c 0,4.69442 -3.80558,8.5 -8.5,8.5 -4.69442,0 -8.5,-3.80558 -8.5,-8.5 V 7.7204142 A 2.9251471,2.9251471 56.714346 0 0 5.7379131,5.036429 Z" transform="translate(0 1)" fill="currentColor" fill-opacity=".1" class="ColorScheme-Text" stroke="currentColor"/>
     <path d="m 4.5,26.5 h 23" transform="translate(0 1)" stroke="currentColor" class="ColorScheme-Text"/>
   </g>
 </svg>
