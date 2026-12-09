@@ -17,6 +17,7 @@ SPDX-License-Identifier: CC0-1.0
   <name xml:lang="bg">Икони Oxygen</name>
   <name xml:lang="ca">Icones Oxygen</name>
   <name xml:lang="ca-valencia">Icones Oxygen</name>
+  <name xml:lang="cs">Ikony Oxygen</name>
   <name xml:lang="es">Iconos Oxígeno</name>
   <name xml:lang="eu">Oxygen gaiaren ikonoak</name>
   <name xml:lang="fi">Oxygen-kuvakkeet</name>
@@ -50,6 +51,7 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="bg">Безплатна тема с икони с отворен код за използване със стила Oxygen Plasma</summary>
   <summary xml:lang="ca">Un tema d'icones de codi lliure i obert que es fa servir amb l'estil Oxygen del Plasma</summary>
   <summary xml:lang="ca-valencia">Un tema d'icones de codi lliure i obert que s'utilitza amb l'estil Oxygen de Plasma</summary>
+  <summary xml:lang="cs">Bezplatný motiv ikon s otevřeným zdrojovým kódem určený pro použití s motivem Oxygen Plasma</summary>
   <summary xml:lang="es">Tema de iconos libre y de código abierto para usar con el estilo Oxígeno de Plasma</summary>
   <summary xml:lang="eu">Plasmaren Oxygen estiloarekin erabiltzeko ikono-gai aske eta sorburu irekikoa</summary>
   <summary xml:lang="fi">Vapaa ja avoimen lähdekoodin kuvaketeema Oxygen-Plasma-teeman kanssa käytettäväksi</summary>
@@ -84,6 +86,7 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="bg">Oxygen Icons е съвместима с freedesktop.org тема за икони, първоначално разработена за работната среда KDE Plasma в комбинация със стила Oxygen. Тя се характеризира с плавни градиенти, меки сенки и леко гланцова визия.</p>
     <p xml:lang="ca">Les icones Oxygen és un tema d'icones compatible amb freedesktop.org desenvolupat originalment per a l'entorn d'escriptori Plasma de KDE en combinació amb l'estil Oxygen. Presenta degradats suaus, ombres suaus i un aspecte lleugerament brillant.</p>
     <p xml:lang="ca-valencia">Les icones Oxygen és un tema d'icones compatible amb freedesktop.org desenvolupat originalment per a l'entorn d'escriptori Plasma de KDE en combinació amb l'estil Oxygen. Presenta degradats suaus, ombres suaus i un aspecte lleugerament brillant.</p>
+    <p xml:lang="cs">Ikony Oxygen je sada ikon kompatibilní s freedesktop.org, která byla původně vyvinutapro pracovní prostředí KDE Plasma v kombinaci s motivem Oxygen.Vyznačuje se plynulými přechody, jemnými stíny a mírně lesklým vzhledem.</p>
     <p xml:lang="es">Iconos Oxígeno es un tema de iconos compatibles con freedesktop.org desarrollado originalmente para el entorno de escritorio Plasma de KDE en combinación con el estilo Oxígeno. Presenta degradados suaves, sombras delicadas y un aspecto ligeramente brillante.</p>
     <p xml:lang="eu">Oxygen ikonoak freedesktop.org-ekin bateragarria den ikono-gai bat da, jatorrian KDE Plasma mahaigaineko ingurunerako garatua, Oxygen estiloarekin batera. Gradiente leunak, itzal leunak, eta itxura pixka bat distiratsua du.</p>
     <p xml:lang="fi">Oxygen-kuvakkeet ovat alkuaan KDE Plasma -työpöytäympäristöön yhdessä Oxygen-tyylin kanssa kehitetty freedesktop.org-yhteensopiva kuvaketeema. Se käyttää pehmeitä liukuvärejä ja varjostuksia sekä aavistuksen kiiltävää ulkoasua.</p>
@@ -124,6 +127,7 @@ SPDX-License-Identifier: CC0-1.0
       <caption xml:lang="bg">Екранна снимка на KMail със стил и тема на иконите Oxygen.</caption>
       <caption xml:lang="ca">Captura de pantalla del KMail amb el tema d'estil i icones Oxygen.</caption>
       <caption xml:lang="ca-valencia">Captura de pantalla de KMail amb el tema d'estil i icones Oxygen.</caption>
+      <caption xml:lang="cs">Snímek obrazovky programu KMail s motivem Oxygen a sadou ikon.</caption>
       <caption xml:lang="es">Captura de pantalla de KMail con el estilo y tema de iconos Oxígeno.</caption>
       <caption xml:lang="eu">Pantaila-argazkian KMail Oxygen estiloarekin eta ikono-gaiarekin.</caption>
       <caption xml:lang="fi">Ruutukaappaus KMailista Oxygen-tyylillä ja -kuvaketeemalla.</caption>
@@ -162,6 +166,7 @@ SPDX-License-Identifier: CC0-1.0
         <p xml:lang="bg">Тази нова версия добавя много нови символни икони за системния панел.</p>
         <p xml:lang="ca">Aquest llançament nou afegeix moltes icones simbòliques noves per a la safata del sistema.</p>
         <p xml:lang="ca-valencia">Este llançament nou afig moltes icones simbòliques noves per a la safata del sistema.</p>
+        <p xml:lang="cs">Tato nová verze přidává do systémové lišty mnoho nových symbolických ikon.</p>
         <p xml:lang="es">Esta nueva versión añade muchos iconos simbólicos nuevos para la bandeja del sistema.</p>
         <p xml:lang="eu">Argitalpen berri honetan sistemaren erretilurako ikono sinboliko asko gehitu dira.</p>
         <p xml:lang="fi">Tämä uusi julkaisu lisää ilmoitusalueen symbolikuvakkeita.</p>
