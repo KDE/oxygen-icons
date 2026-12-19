@@ -22,6 +22,8 @@
 #include <QObject>
 #include <QTest>
 
+#include <algorithm>
+
 #include "testhelpers.h"
 
 class NewlineTest : public QObject
@@ -29,18 +31,19 @@ class NewlineTest : public QObject
     Q_OBJECT
 
 private Q_SLOTS:
-    // Files that contain a newline in their name
+    // Even a single space in an icon name can invalidate the GTK icon cache.
     void test_whitespace()
     {
         QList<QString> brokenFiles;
         QDirIterator it(PROJECT_SOURCE_DIR, QDir::Files | QDir::System, QDirIterator::Subdirectories);
         while (it.hasNext()) {
             it.next();
-            if (it.fileName().simplified() != it.fileName()) {
+            const auto name = it.fileName();
+            if (std::any_of(name.cbegin(), name.cend(), [](QChar c) { return c.isSpace(); })) {
                 brokenFiles << it.filePath();
             }
         }
-        failListContent(brokenFiles, QStringLiteral("Found file with bad characters (https://doc.qt.io/qt-5/qstring.html#simplified):\n"));
+        failListContent(brokenFiles, QStringLiteral("Found whitespace in file names:\n"));
     }
 };
 
